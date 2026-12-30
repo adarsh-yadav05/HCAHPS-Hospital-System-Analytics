@@ -1,0 +1,130 @@
+// ============================================================================
+// HCAHPS SURVEY ANALYSIS — DAX MEASURE LIBRARY
+// Place all measures inside a dedicated "_Measures" table in Power BI Desktop.
+// Star Schema:
+//   hcahps_responses (Fact)
+//     -> hospitals (Facility_ID)
+//     -> hcahps_measures (Measure_ID)
+//     -> hospitals -> hcahps_states (State_Code)
+// ============================================================================
+
+// --- CORE KPI MEASURES ---
+
+Total Hospitals =
+DISTINCTCOUNT( hcahps_responses[Facility_ID] )
+
+Total Completed Surveys =
+// Deduplicates per hospital-quarter since surveys repeat across all 10 measures
+SUMX(
+    VALUES( hcahps_responses[Facility_ID] ),
+    SUMX(
+        VALUES( hcahps_responses[Reporting_Quarter] ),
+        CALCULATE( MAX( hcahps_responses[Completed_Surveys] ) )
+    )
+)
+
+Avg Response Rate % =
+DIVIDE( AVERAGE( hcahps_responses[Response_Rate_Pct] ), 100, 0 )
+
+Top-Box Score % =
+DIVIDE( AVERAGE( hcahps_responses[Top_Box_Pct] ), 100, 0 )
+
+Middle-Box Score % =
+DIVIDE( AVERAGE( hcahps_responses[Middle_Box_Pct] ), 100, 0 )
+
+Bottom-Box Score % =
+DIVIDE( AVERAGE( hcahps_responses[Bottom_Box_Pct] ), 100, 0 )
+
+Linear Mean Score =
+AVERAGE( hcahps_responses[Linear_Mean_Score] )
+
+National Benchmark % =
+DIVIDE( AVERAGE( hcahps_responses[National_Benchmark_Pct] ), 100, 0 )
+
+Benchmark Variance (pp) =
+// Percentage-point difference vs. CMS National Benchmark
+AVERAGE( hcahps_responses[Top_Box_Pct] ) - AVERAGE( hcahps_responses[National_Benchmark_Pct] )
+
+Avg Hospital Star Rating =
+CALCULATE(
+    AVERAGE( hospitals[CMS_Overall_Star_Rating] ),
+    VALUES( hcahps_responses[Facility_ID] )
+)
+
+// --- PERFORMANCE CLASSIFICATION & BENCHMARKING ---
+
+Hospitals Above Benchmark =
+COUNTROWS(
+    FILTER(
+        VALUES( hospitals[Facility_ID] ),
+        [Benchmark Variance (pp)] >= 0
+    )
+)
+
+% Hospitals Above Benchmark =
+DIVIDE( [Hospitals Above Benchmark], [Total Hospitals], 0 )
+
+High-Risk Bottom-Box Flag =
+// Highlights hospitals/measures with Bottom-Box > 12%
+IF( [Bottom-Box Score %] > 0.12, "At Risk", "On Track" )
+
+Variance Color Hex =
+SWITCH(
+    TRUE(),
+    [Benchmark Variance (pp)] >= 1.5, "#0D9488",  // Medical Teal (Strong)
+    [Benchmark Variance (pp)] >= 0.0, "#0284C7",  // Sky Blue (Meets Benchmark)
+    [Benchmark Variance (pp)] >= -2.0, "#D97706", // Amber (Watch)
+    "#E11D48"                                     // Coral Red (Priority Action)
+)
+
+// --- TIME INTELLIGENCE & TREND ---
+
+Previous Quarter Top-Box % =
+VAR CurrentEnd = MAX( hcahps_responses[End_Date] )
+VAR PrevEnd =
+    CALCULATE(
+        MAX( hcahps_responses[End_Date] ),
+        REMOVEFILTERS( hcahps_responses[Reporting_Quarter], hcahps_responses[Year], hcahps_responses[Quarter_Num] ),
+        hcahps_responses[End_Date] < CurrentEnd
+    )
+RETURN
+    CALCULATE(
+        [Top-Box Score %],
+        REMOVEFILTERS( hcahps_responses[Reporting_Quarter], hcahps_responses[Year], hcahps_responses[Quarter_Num] ),
+        hcahps_responses[End_Date] = PrevEnd
+    )
+
+QoQ Top-Box Change (pp) =
+VAR Curr = [Top-Box Score %]
+VAR Prev = [Previous Quarter Top-Box %]
+RETURN
+    IF( NOT ISBLANK( Prev ), ( Curr - Prev ) * 100, BLANK() )
+
+// --- DYNAMIC SUMMARY LABELS ---
+
+Strongest Measure =
+VAR TopTable =
+    TOPN(
+        1,
+        ALLSELECTED( hcahps_measures[Measure_Name] ),
+        [Top-Box Score %],
+        DESC
+    )
+RETURN
+    CONCATENATEX( TopTable, hcahps_measures[Measure_Name], ", " )
+
+Lowest Measure =
+VAR BotTable =
+    TOPN(
+        1,
+        ALLSELECTED( hcahps_measures[Measure_Name] ),
+        [Top-Box Score %],
+        ASC
+    )
+RETURN
+    CONCATENATEX( BotTable, hcahps_measures[Measure_Name], ", " )
+
+KPI Variance Label =
+VAR v = [Benchmark Variance (pp)]
+RETURN
+    FORMAT( v, "+0.0;-0.0;0.0" ) & " pp vs CMS Benchmark"

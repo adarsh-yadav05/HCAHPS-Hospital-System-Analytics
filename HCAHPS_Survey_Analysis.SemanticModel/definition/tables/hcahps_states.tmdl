@@ -1,0 +1,37 @@
+table hcahps_states
+	lineageTag: 6e51d5cf-b69f-5584-83cb-080e86abb566
+
+	column State_Code
+		dataType: string
+		lineageTag: 17a3b3d3-dde1-5449-80bf-65fcf72f7b98
+		summarizeBy: none
+		sourceColumn: State_Code
+
+	column State_Name
+		dataType: string
+		lineageTag: 72e3998e-2398-57e5-a24a-eba4e53b1b69
+		summarizeBy: none
+		sourceColumn: State_Name
+
+	column Region
+		dataType: string
+		lineageTag: 741af6cc-e5db-51ce-8c0c-3681321464fa
+		summarizeBy: none
+		sourceColumn: Region
+
+	column Regional_Quality_Index
+		dataType: double
+		formatString: 0.0
+		lineageTag: dc5defa1-ed34-518e-9bab-d7e3eff7a4c5
+		summarizeBy: average
+		sourceColumn: Regional_Quality_Index
+
+	partition hcahps_states = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolderPath & "\hcahps_states.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"State_Code", type text}, {"State_Name", type text}, {"Region", type text}, {"Regional_Quality_Index", type number}})
+				in
+				    Typed

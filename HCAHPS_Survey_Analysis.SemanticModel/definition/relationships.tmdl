@@ -1,0 +1,11 @@
+relationship 76904b37-44ff-5dd8-8782-b63a944443ac
+	fromColumn: hcahps_responses.Facility_ID
+	toColumn: hospitals.Facility_ID
+
+relationship 44c77141-735d-501f-9b68-87cb92f2b9b1
+	fromColumn: hcahps_responses.Measure_ID
+	toColumn: hcahps_measures.Measure_ID
+
+relationship 5ddce26a-a453-54ea-87c1-96a8a8a70b27
+	fromColumn: hospitals.State_Code
+	toColumn: hcahps_states.State_Code

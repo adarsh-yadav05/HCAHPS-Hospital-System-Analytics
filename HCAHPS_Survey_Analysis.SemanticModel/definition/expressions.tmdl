@@ -1,0 +1,4 @@
+expression DataFolderPath = "C:\Users\adars\OneDrive\Documents\css\hcahps-powerbi-analysis\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 9aa8edec-9465-514a-ba8d-8efda0b6f4fb
+	annotation PBI_NavigationStepName = Navigation
+	annotation PBI_ResultType = Text

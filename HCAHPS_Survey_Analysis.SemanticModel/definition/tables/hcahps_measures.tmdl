@@ -1,0 +1,51 @@
+table hcahps_measures
+	lineageTag: 7c4cd542-438f-55e3-aa94-d1ee12708afb
+
+	column Measure_ID
+		dataType: string
+		lineageTag: af734cfc-0e56-5b1d-b91a-afafe98bbf02
+		summarizeBy: none
+		sourceColumn: Measure_ID
+
+	column Measure_Name
+		dataType: string
+		lineageTag: e26d4680-c81c-53df-b86b-d5fdce26cab3
+		summarizeBy: none
+		sourceColumn: Measure_Name
+		sortByColumn: Sort_Order
+
+	column Measure_Description
+		dataType: string
+		lineageTag: ba2cc84f-e036-56b9-99b8-f769e0d634da
+		summarizeBy: none
+		sourceColumn: Measure_Description
+
+	column Domain
+		dataType: string
+		lineageTag: d8a26136-e02a-51ce-ab18-75177e716ee3
+		summarizeBy: none
+		sourceColumn: Domain
+
+	column National_Benchmark_Pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: f6091eb3-d4d4-53e2-8869-8f729ee09744
+		summarizeBy: average
+		sourceColumn: National_Benchmark_Pct
+
+	column Sort_Order
+		dataType: int64
+		formatString: 0
+		lineageTag: 1bd3c4a0-dc9f-549d-9528-c739c02d2529
+		summarizeBy: none
+		sourceColumn: Sort_Order
+
+	partition hcahps_measures = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolderPath & "\hcahps_measures.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"Measure_ID", type text}, {"Measure_Name", type text}, {"Measure_Description", type text}, {"Domain", type text}, {"National_Benchmark_Pct", type number}, {"Sort_Order", Int64.Type}})
+				in
+				    Typed

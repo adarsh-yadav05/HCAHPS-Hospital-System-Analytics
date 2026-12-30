@@ -1,0 +1,11 @@
+State_Code,State_Name,Region,Regional_Quality_Index
+CA,California,West,72.0
+TX,Texas,South,69.0
+FL,Florida,South,67.0
+NY,New York,Northeast,66.0
+PA,Pennsylvania,Northeast,71.0
+OH,Ohio,Midwest,72.0
+IL,Illinois,Midwest,70.0
+NC,North Carolina,South,71.0
+WA,Washington,West,74.0
+CO,Colorado,West,75.0

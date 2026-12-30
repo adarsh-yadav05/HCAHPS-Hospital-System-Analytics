@@ -1,0 +1,127 @@
+table hcahps_responses
+	lineageTag: a2466b4d-4944-5263-bdd4-da7eb9d2eb13
+
+	column Response_ID
+		dataType: string
+		lineageTag: 9282151a-8b3f-5d90-aa17-4304b6bb0a64
+		summarizeBy: none
+		sourceColumn: Response_ID
+
+	column Facility_ID
+		dataType: string
+		lineageTag: 8b31b2f9-56b5-5902-b289-3185ed730c89
+		summarizeBy: none
+		sourceColumn: Facility_ID
+
+	column Measure_ID
+		dataType: string
+		lineageTag: d8a2890a-5be8-5e59-8263-83db33dd2149
+		summarizeBy: none
+		sourceColumn: Measure_ID
+
+	column Reporting_Quarter
+		dataType: string
+		lineageTag: 9bfa7c7a-8def-5c39-b912-c6a400dd9982
+		summarizeBy: none
+		sourceColumn: Reporting_Quarter
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: d23b3611-813c-5c28-965f-ccd17df9db5b
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Quarter_Num
+		dataType: int64
+		formatString: 0
+		lineageTag: 3fb53952-98a3-5530-83b7-c58763ede90f
+		summarizeBy: none
+		sourceColumn: Quarter_Num
+
+	column Start_Date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 60d0327a-1abc-530f-9104-233c75561816
+		summarizeBy: none
+		sourceColumn: Start_Date
+
+	column End_Date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 1bd46906-3f46-595d-8248-4acd9de1f501
+		summarizeBy: none
+		sourceColumn: End_Date
+
+	column Top_Box_Pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 66b296a7-d3fd-5bd2-92fa-6bd0bab6b784
+		summarizeBy: average
+		sourceColumn: Top_Box_Pct
+
+	column Middle_Box_Pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: c48cb2a2-ea46-5858-b431-80c5331eab44
+		summarizeBy: average
+		sourceColumn: Middle_Box_Pct
+
+	column Bottom_Box_Pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6b98e743-140f-5bc0-b2af-18dabf6be668
+		summarizeBy: average
+		sourceColumn: Bottom_Box_Pct
+
+	column Linear_Mean_Score
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1c4bbcab-742e-5759-8b9c-e71e3df6d847
+		summarizeBy: average
+		sourceColumn: Linear_Mean_Score
+
+	column National_Benchmark_Pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 267c2c59-0866-5c74-ab7a-6a0230ea710c
+		summarizeBy: average
+		sourceColumn: National_Benchmark_Pct
+
+	column Benchmark_Variance_pp
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: f7129a7a-9175-5c21-b873-f9cb0004b8b5
+		summarizeBy: average
+		sourceColumn: Benchmark_Variance_pp
+
+	column Star_Rating
+		dataType: int64
+		formatString: 0
+		lineageTag: bdcc5826-01c2-5cc2-937e-ed897fd1ec93
+		summarizeBy: average
+		sourceColumn: Star_Rating
+
+	column Completed_Surveys
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 1c69c8fb-879a-5090-a7ea-9a33d1c672fd
+		summarizeBy: sum
+		sourceColumn: Completed_Surveys
+
+	column Response_Rate_Pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: edb5ea2a-2059-54ac-ac48-a84ae7439882
+		summarizeBy: average
+		sourceColumn: Response_Rate_Pct
+
+	partition hcahps_responses = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolderPath & "\hcahps_responses.csv"), [Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"Response_ID", type text}, {"Facility_ID", type text}, {"Measure_ID", type text}, {"Reporting_Quarter", type text}, {"Year", Int64.Type}, {"Quarter_Num", Int64.Type}, {"Start_Date", type date}, {"End_Date", type date}, {"Top_Box_Pct", type number}, {"Middle_Box_Pct", type number}, {"Bottom_Box_Pct", type number}, {"Linear_Mean_Score", type number}, {"National_Benchmark_Pct", type number}, {"Benchmark_Variance_pp", type number}, {"Star_Rating", Int64.Type}, {"Completed_Surveys", Int64.Type}, {"Response_Rate_Pct", type number}})
+				in
+				    Typed

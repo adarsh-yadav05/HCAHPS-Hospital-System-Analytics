@@ -1,0 +1,95 @@
+table _Measures
+	lineageTag: da53ddf9-304c-5545-b985-7f7fe20ce7fd
+
+	measure 'Total Hospitals' = DISTINCTCOUNT(hcahps_responses[Facility_ID])
+		formatString: #,##0
+		displayFolder: Core KPIs
+		lineageTag: 4776fd67-d599-5822-87a4-01f64347e936
+
+	measure 'Total Completed Surveys' = SUMX(VALUES(hcahps_responses[Facility_ID]), SUMX(VALUES(hcahps_responses[Reporting_Quarter]), CALCULATE(MAX(hcahps_responses[Completed_Surveys]))))
+		formatString: #,##0
+		displayFolder: Core KPIs
+		lineageTag: ac944ff7-2865-512d-ad5d-e2afc253d326
+
+	measure 'Avg Response Rate %' = DIVIDE(AVERAGE(hcahps_responses[Response_Rate_Pct]), 100, 0)
+		formatString: 0.0%
+		displayFolder: Core KPIs
+		lineageTag: be26aea8-9e25-5dd1-af50-2cbde7b5fcfe
+
+	measure 'Top-Box Score %' = DIVIDE(AVERAGE(hcahps_responses[Top_Box_Pct]), 100, 0)
+		formatString: 0.0%
+		displayFolder: Core KPIs
+		lineageTag: da01b5d3-017d-5e98-98dc-5830a475bed7
+
+	measure 'Middle-Box Score %' = DIVIDE(AVERAGE(hcahps_responses[Middle_Box_Pct]), 100, 0)
+		formatString: 0.0%
+		displayFolder: Core KPIs
+		lineageTag: e01a4c7a-d7d6-5c7e-8d54-90cda9c21ef3
+
+	measure 'Bottom-Box Score %' = DIVIDE(AVERAGE(hcahps_responses[Bottom_Box_Pct]), 100, 0)
+		formatString: 0.0%
+		displayFolder: Core KPIs
+		lineageTag: fb7e865a-eafc-5b0b-aa35-3dc950e08fb0
+
+	measure 'Linear Mean Score' = AVERAGE(hcahps_responses[Linear_Mean_Score])
+		formatString: 0.0
+		displayFolder: Core KPIs
+		lineageTag: d88d443b-6698-5e98-b315-c53c93e12337
+
+	measure 'National Benchmark %' = DIVIDE(AVERAGE(hcahps_responses[National_Benchmark_Pct]), 100, 0)
+		formatString: 0.0%
+		displayFolder: Benchmarking
+		lineageTag: 6f00d4c3-f061-510a-a012-db475f75f36c
+
+	measure 'Benchmark Variance (pp)' = AVERAGE(hcahps_responses[Top_Box_Pct]) - AVERAGE(hcahps_responses[National_Benchmark_Pct])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Benchmarking
+		lineageTag: 12306850-aa75-5a01-bc67-c744792ce8df
+
+	measure 'Avg Hospital Star Rating' = CALCULATE(AVERAGE(hospitals[CMS_Overall_Star_Rating]), VALUES(hcahps_responses[Facility_ID]))
+		formatString: 0.00
+		displayFolder: Benchmarking
+		lineageTag: 94d0d73d-3672-5866-a46f-dbba6fe2ca89
+
+	measure 'Hospitals Above Benchmark' = COUNTROWS(FILTER(VALUES(hospitals[Facility_ID]), [Benchmark Variance (pp)] >= 0))
+		formatString: #,##0
+		displayFolder: Benchmarking
+		lineageTag: 7da6092e-0377-5867-b796-4efcc4721b2b
+
+	measure '% Hospitals Above Benchmark' = DIVIDE([Hospitals Above Benchmark], [Total Hospitals], 0)
+		formatString: 0.0%
+		displayFolder: Benchmarking
+		lineageTag: a767e47e-3962-5867-9a34-00be9c862f1a
+
+	measure 'High-Risk Bottom-Box Flag' = IF([Bottom-Box Score %] > 0.12, "At Risk", "On Track")
+		displayFolder: Benchmarking
+		lineageTag: b9bd12af-d776-57dc-affc-73ed5fbae204
+
+	measure 'Variance Color Hex' = SWITCH(TRUE(), [Benchmark Variance (pp)] >= 1.5, "#0D9488", [Benchmark Variance (pp)] >= 0.0, "#0284C7", [Benchmark Variance (pp)] >= -2.0, "#D97706", "#E11D48")
+		displayFolder: Formatting
+		lineageTag: 190c53e6-dbe7-57ec-b547-3c70af4f3a04
+
+	measure 'Previous Quarter Top-Box %' = VAR CurrentEnd = MAX(hcahps_responses[End_Date]) VAR PrevEnd = CALCULATE(MAX(hcahps_responses[End_Date]), REMOVEFILTERS(hcahps_responses[Reporting_Quarter], hcahps_responses[Year], hcahps_responses[Quarter_Num]), hcahps_responses[End_Date] < CurrentEnd) RETURN CALCULATE([Top-Box Score %], REMOVEFILTERS(hcahps_responses[Reporting_Quarter], hcahps_responses[Year], hcahps_responses[Quarter_Num]), hcahps_responses[End_Date] = PrevEnd)
+		formatString: 0.0%
+		displayFolder: Time Intelligence
+		lineageTag: bd9238ff-8402-52da-ba24-ed80ab24c3fe
+
+	measure 'QoQ Top-Box Change (pp)' = VAR Curr = [Top-Box Score %] VAR Prev = [Previous Quarter Top-Box %] RETURN IF(NOT ISBLANK(Prev), (Curr - Prev) * 100, BLANK())
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Time Intelligence
+		lineageTag: d5056ae4-a619-582b-89dc-f37d48efe530
+
+	measure 'KPI Variance Label' = FORMAT([Benchmark Variance (pp)], "+0.0;-0.0;0.0") & " pp vs CMS Benchmark"
+		displayFolder: Formatting
+		lineageTag: 7653ef79-8da5-5156-84b3-4b80dcc1eb10
+
+	column Dummy
+		dataType: int64
+		isHidden
+		lineageTag: 22d54c38-1f70-581c-861f-a3ecd4792ae3
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW("Value", 1)

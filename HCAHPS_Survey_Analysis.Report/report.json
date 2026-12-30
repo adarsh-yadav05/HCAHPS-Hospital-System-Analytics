@@ -1,0 +1,376 @@
+{
+  "config": "{\"version\": \"5.54\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU06\", \"version\": \"5.54\", \"type\": 2}, \"customTheme\": {\"name\": \"hcahps_healthcare_theme.json\", \"version\": \"5.54\", \"type\": 1}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "hcahps_healthcare_theme.json",
+            "path": "StaticResources/SharedResources/BaseThemes/hcahps_healthcare_theme.json",
+            "type": 100
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": 0,
+      "name": "ReportSectionOverview",
+      "displayName": "Executive Overview",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 12,
+          "z": 10,
+          "width": 1248,
+          "height": 54,
+          "config": "{\"name\": \"6077c2e5-dce0-5cd5-90e9-350055c17467\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 12, \"z\": 10, \"width\": 1248, \"height\": 54, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"HCAHPS PATIENT EXPERIENCE & SURVEY ANALYTICS  |  2025 Q1 \\u2013 2026 Q2\", \"textStyle\": {\"fontFamily\": \"Segoe UI\", \"fontSize\": \"18pt\", \"fontWeight\": \"bold\", \"color\": \"#FFFFFF\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0F2C59'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 76,
+          "z": 20,
+          "width": 295,
+          "height": 58,
+          "config": "{\"name\": \"01ea53d2-be21-504b-b2f8-ffb401847736\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 76, \"z\": 20, \"width\": 295, \"height\": 58, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hospitals.Region\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hospitals\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Region\"}, \"Name\": \"hospitals.Region\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Region'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 325,
+          "y": 76,
+          "z": 30,
+          "width": 305,
+          "height": 58,
+          "config": "{\"name\": \"d8a3a10a-6cae-5a3b-88ed-01121553684a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 325, \"y\": 76, \"z\": 30, \"width\": 305, \"height\": 58, \"tabOrder\": 30}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hospitals.Hospital_Type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hospitals\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Hospital_Type\"}, \"Name\": \"hospitals.Hospital_Type\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Hospital Type'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 76,
+          "z": 40,
+          "width": 315,
+          "height": 58,
+          "config": "{\"name\": \"bd0399ec-ee47-5e98-b08c-278b797e55cd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 76, \"z\": 40, \"width\": 315, \"height\": 58, \"tabOrder\": 40}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hospitals.Ownership\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hospitals\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Ownership\"}, \"Name\": \"hospitals.Ownership\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Ownership'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 973,
+          "y": 76,
+          "z": 50,
+          "width": 291,
+          "height": 58,
+          "config": "{\"name\": \"2aac52af-21f4-52b7-83f2-4c531440a2fb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 973, \"y\": 76, \"z\": 50, \"width\": 291, \"height\": 58, \"tabOrder\": 50}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hcahps_responses.Reporting_Quarter\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hcahps_responses\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Reporting_Quarter\"}, \"Name\": \"hcahps_responses.Reporting_Quarter\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Reporting Quarter'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 146,
+          "z": 60,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\": \"1b09a7a0-6e33-591e-b619-01283d3ec7ea\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 146, \"z\": 60, \"width\": 200, \"height\": 96, \"tabOrder\": 60}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top-Box Score'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 226,
+          "y": 146,
+          "z": 70,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\": \"e29014d6-dc00-5b8d-b8dd-e806eb6d4f2e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 226, \"y\": 146, \"z\": 70, \"width\": 200, \"height\": 96, \"tabOrder\": 70}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Benchmark Variance (pp)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Benchmark Variance (pp)\"}, \"Name\": \"_Measures.Benchmark Variance (pp)\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'vs CMS Benchmark (pp)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 436,
+          "y": 146,
+          "z": 80,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\": \"875f4bad-ea85-580f-9695-a5c49a0dfafd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 436, \"y\": 146, \"z\": 80, \"width\": 200, \"height\": 96, \"tabOrder\": 80}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Bottom-Box Score %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Bottom-Box Score %\"}, \"Name\": \"_Measures.Bottom-Box Score %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Bottom-Box Score'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 146,
+          "z": 90,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\": \"04903c99-c9b5-50c5-8210-a0d626f238cc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 146, \"z\": 90, \"width\": 200, \"height\": 96, \"tabOrder\": 90}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Total Completed Surveys\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Completed Surveys\"}, \"Name\": \"_Measures.Total Completed Surveys\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Completed Surveys'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856,
+          "y": 146,
+          "z": 100,
+          "width": 200,
+          "height": 96,
+          "config": "{\"name\": \"1f038c91-a2fa-5211-961c-9a4c349b7fcf\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 146, \"z\": 100, \"width\": 200, \"height\": 96, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Avg Response Rate %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Avg Response Rate %\"}, \"Name\": \"_Measures.Avg Response Rate %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Response Rate'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1066,
+          "y": 146,
+          "z": 110,
+          "width": 198,
+          "height": 96,
+          "config": "{\"name\": \"3a322031-492e-57ee-b377-6b5d4a3d87ca\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1066, \"y\": 146, \"z\": 110, \"width\": 198, \"height\": 96, \"tabOrder\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Avg Hospital Star Rating\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Avg Hospital Star Rating\"}, \"Name\": \"_Measures.Avg Hospital Star Rating\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg CMS Star Rating'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 256,
+          "z": 120,
+          "width": 614,
+          "height": 222,
+          "config": "{\"name\": \"429d15d6-109f-5ed1-ba08-050e31c442bb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 256, \"z\": 120, \"width\": 614, \"height\": 222, \"tabOrder\": 120}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hcahps_responses.Reporting_Quarter\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}, {\"queryRef\": \"_Measures.National Benchmark %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hcahps_responses\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Reporting_Quarter\"}, \"Name\": \"hcahps_responses.Reporting_Quarter\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"National Benchmark %\"}, \"Name\": \"_Measures.National Benchmark %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Quarterly Top-Box Score Trend vs Benchmark'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 256,
+          "z": 130,
+          "width": 620,
+          "height": 222,
+          "config": "{\"name\": \"f85efb6c-ef22-5866-ab80-ac3beb11bf36\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 256, \"z\": 130, \"width\": 620, \"height\": 222, \"tabOrder\": 130}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hcahps_measures.Measure_Name\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}, {\"queryRef\": \"_Measures.National Benchmark %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hcahps_measures\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Measure_Name\"}, \"Name\": \"hcahps_measures.Measure_Name\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"National Benchmark %\"}, \"Name\": \"_Measures.National Benchmark %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top-Box Score % by HCAHPS Measure'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 490,
+          "z": 140,
+          "width": 410,
+          "height": 214,
+          "config": "{\"name\": \"5fbebda6-20ea-5587-a504-e15d6c298b9f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 490, \"z\": 140, \"width\": 410, \"height\": 214, \"tabOrder\": 140}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hospitals.Region\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hospitals\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Region\"}, \"Name\": \"hospitals.Region\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top-Box Score % by Region'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 438,
+          "y": 490,
+          "z": 150,
+          "width": 414,
+          "height": 214,
+          "config": "{\"name\": \"a189b313-fb6d-5862-8c96-87fbcb09c98b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 438, \"y\": 490, \"z\": 150, \"width\": 414, \"height\": 214, \"tabOrder\": 150}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hospitals.Ownership\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hospitals\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Ownership\"}, \"Name\": \"hospitals.Ownership\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top-Box Score % by Ownership'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 864,
+          "y": 490,
+          "z": 160,
+          "width": 400,
+          "height": 214,
+          "config": "{\"name\": \"99a24144-764a-5e4e-ba20-2847b6c18e41\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 864, \"y\": 490, \"z\": 160, \"width\": 400, \"height\": 214, \"tabOrder\": 160}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hcahps_measures.Domain\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}, {\"queryRef\": \"_Measures.Bottom-Box Score %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hcahps_measures\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Domain\"}, \"Name\": \"hcahps_measures.Domain\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Bottom-Box Score %\"}, \"Name\": \"_Measures.Bottom-Box Score %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top-Box vs Bottom-Box by Domain'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 1,
+      "name": "ReportSectionMeasures",
+      "displayName": "Measures & Domains",
+      "filters": "[]",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 12,
+          "z": 10,
+          "width": 1248,
+          "height": 54,
+          "config": "{\"name\": \"fdd8c300-82e1-5820-9b9f-e4793dba499f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 12, \"z\": 10, \"width\": 1248, \"height\": 54, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"MEASURE & DOMAIN DEEP DIVE  |  QUALITY IMPROVEMENT PRIORITIES\", \"textStyle\": {\"fontFamily\": \"Segoe UI\", \"fontSize\": \"18pt\", \"fontWeight\": \"bold\", \"color\": \"#FFFFFF\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0D9488'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 76,
+          "z": 20,
+          "width": 395,
+          "height": 58,
+          "config": "{\"name\": \"49b002fe-3d46-54cf-b624-8e8c8541957d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 76, \"z\": 20, \"width\": 395, \"height\": 58, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hcahps_measures.Domain\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hcahps_measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Domain\"}, \"Name\": \"hcahps_measures.Domain\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Survey Domain'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 426,
+          "y": 76,
+          "z": 30,
+          "width": 415,
+          "height": 58,
+          "config": "{\"name\": \"6d0cf974-cf4e-58ab-a9d9-2e230fa67b18\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 426, \"y\": 76, \"z\": 30, \"width\": 415, \"height\": 58, \"tabOrder\": 30}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hospitals.Size_Tier\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hospitals\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Size_Tier\"}, \"Name\": \"hospitals.Size_Tier\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Hospital Bed Size'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 856,
+          "y": 76,
+          "z": 40,
+          "width": 408,
+          "height": 58,
+          "config": "{\"name\": \"f9588e13-608e-5cb2-98c6-2f5b1f26a87a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 856, \"y\": 76, \"z\": 40, \"width\": 408, \"height\": 58, \"tabOrder\": 40}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hcahps_responses.Reporting_Quarter\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hcahps_responses\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Reporting_Quarter\"}, \"Name\": \"hcahps_responses.Reporting_Quarter\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Reporting Quarter'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 148,
+          "z": 50,
+          "width": 760,
+          "height": 290,
+          "config": "{\"name\": \"46d58b13-94cd-5334-a114-63daaaa96e23\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 148, \"z\": 50, \"width\": 760, \"height\": 290, \"tabOrder\": 50}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hcahps_measures.Measure_Name\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}, {\"queryRef\": \"_Measures.Middle-Box Score %\"}, {\"queryRef\": \"_Measures.Bottom-Box Score %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hcahps_measures\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Measure_Name\"}, \"Name\": \"hcahps_measures.Measure_Name\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Middle-Box Score %\"}, \"Name\": \"_Measures.Middle-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Bottom-Box Score %\"}, \"Name\": \"_Measures.Bottom-Box Score %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Full Response Distribution by Measure'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 790,
+          "y": 148,
+          "z": 60,
+          "width": 474,
+          "height": 290,
+          "config": "{\"name\": \"f700f583-4825-5789-b98c-e963f295c3ef\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 790, \"y\": 148, \"z\": 60, \"width\": 474, \"height\": 290, \"tabOrder\": 60}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hcahps_measures.Measure_Name\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Benchmark Variance (pp)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hcahps_measures\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Measure_Name\"}, \"Name\": \"hcahps_measures.Measure_Name\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Benchmark Variance (pp)\"}, \"Name\": \"_Measures.Benchmark Variance (pp)\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Variance vs CMS National Benchmark (pp)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 452,
+          "z": 70,
+          "width": 620,
+          "height": 252,
+          "config": "{\"name\": \"0b8ecf97-90c1-5af8-9006-e6020993787e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 452, \"z\": 70, \"width\": 620, \"height\": 252, \"tabOrder\": 70}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hcahps_responses.Reporting_Quarter\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Bottom-Box Score %\"}, {\"queryRef\": \"_Measures.Avg Response Rate %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hcahps_responses\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Reporting_Quarter\"}, \"Name\": \"hcahps_responses.Reporting_Quarter\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Bottom-Box Score %\"}, \"Name\": \"_Measures.Bottom-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Avg Response Rate %\"}, \"Name\": \"_Measures.Avg Response Rate %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Bottom-Box Risk & Response Rate Trend'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 452,
+          "z": 80,
+          "width": 614,
+          "height": 252,
+          "config": "{\"name\": \"ce2608e2-6ae0-5c49-9a48-c8326363236b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 452, \"z\": 80, \"width\": 614, \"height\": 252, \"tabOrder\": 80}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hospitals.Size_Tier\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}, {\"queryRef\": \"_Measures.Bottom-Box Score %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hospitals\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Size_Tier\"}, \"Name\": \"hospitals.Size_Tier\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Bottom-Box Score %\"}, \"Name\": \"_Measures.Bottom-Box Score %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Performance by Hospital Bed Size'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 2,
+      "name": "ReportSectionBenchmarking",
+      "displayName": "State & Hospital Benchmarks",
+      "filters": "[]",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 12,
+          "z": 10,
+          "width": 1248,
+          "height": 54,
+          "config": "{\"name\": \"45ca2220-ba6d-56fe-a2b8-f6844d9c86fb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 12, \"z\": 10, \"width\": 1248, \"height\": 54, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"HOSPITAL & STATE BENCHMARKING  |  PEER COMPARISON\", \"textStyle\": {\"fontFamily\": \"Segoe UI\", \"fontSize\": \"18pt\", \"fontWeight\": \"bold\", \"color\": \"#FFFFFF\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0F2C59'\"}}}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 76,
+          "z": 20,
+          "width": 400,
+          "height": 58,
+          "config": "{\"name\": \"e377d949-8543-5d4a-963c-f7d973e995d6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 76, \"z\": 20, \"width\": 400, \"height\": 58, \"tabOrder\": 20}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hcahps_states.State_Name\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hcahps_states\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"State_Name\"}, \"Name\": \"hcahps_states.State_Name\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'State'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 430,
+          "y": 76,
+          "z": 30,
+          "width": 400,
+          "height": 58,
+          "config": "{\"name\": \"52d647cc-a40a-5dd6-884a-7d913f606881\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 430, \"y\": 76, \"z\": 30, \"width\": 400, \"height\": 58, \"tabOrder\": 30}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hospitals.Ownership\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hospitals\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Ownership\"}, \"Name\": \"hospitals.Ownership\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Ownership'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 844,
+          "y": 76,
+          "z": 40,
+          "width": 420,
+          "height": 58,
+          "config": "{\"name\": \"6f46bcce-afe8-5655-8a7b-b2e4c1082c51\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 844, \"y\": 76, \"z\": 40, \"width\": 420, \"height\": 58, \"tabOrder\": 40}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"hospitals.Hospital_Type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"e\", \"Entity\": \"hospitals\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"e\"}}, \"Property\": \"Hospital_Type\"}, \"Name\": \"hospitals.Hospital_Type\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Hospital Type'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 146,
+          "z": 50,
+          "width": 300,
+          "height": 92,
+          "config": "{\"name\": \"4f59b4c7-04a8-5dd6-b788-4908b13c2b14\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 146, \"z\": 50, \"width\": 300, \"height\": 92, \"tabOrder\": 50}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Hospitals Above Benchmark\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Hospitals Above Benchmark\"}, \"Name\": \"_Measures.Hospitals Above Benchmark\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Hospitals >= Benchmark'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 330,
+          "y": 146,
+          "z": 60,
+          "width": 300,
+          "height": 92,
+          "config": "{\"name\": \"b9e8ccbe-8956-58b5-8e5f-5c51553e613f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 330, \"y\": 146, \"z\": 60, \"width\": 300, \"height\": 92, \"tabOrder\": 60}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.% Hospitals Above Benchmark\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"% Hospitals Above Benchmark\"}, \"Name\": \"_Measures.% Hospitals Above Benchmark\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'% Above Benchmark'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 146,
+          "z": 70,
+          "width": 300,
+          "height": 92,
+          "config": "{\"name\": \"05e1ca4c-bcc9-56a3-873a-6e26f718c6c8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 146, \"z\": 70, \"width\": 300, \"height\": 92, \"tabOrder\": 70}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Linear Mean Score\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Linear Mean Score\"}, \"Name\": \"_Measures.Linear Mean Score\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Avg Linear Mean Score'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 958,
+          "y": 146,
+          "z": 80,
+          "width": 306,
+          "height": 92,
+          "config": "{\"name\": \"cc030df0-c9eb-5fb1-9b12-327422276d56\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 958, \"y\": 146, \"z\": 80, \"width\": 306, \"height\": 92, \"tabOrder\": 80}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.QoQ Top-Box Change (pp)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"QoQ Top-Box Change (pp)\"}, \"Name\": \"_Measures.QoQ Top-Box Change (pp)\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'QoQ Top-Box Change (pp)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 252,
+          "z": 90,
+          "width": 612,
+          "height": 452,
+          "config": "{\"name\": \"462a073d-11a9-5ac8-a4e8-959a30e6207e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 252, \"z\": 90, \"width\": 612, \"height\": 452, \"tabOrder\": 90}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hcahps_states.State_Name\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}, {\"queryRef\": \"_Measures.National Benchmark %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hcahps_states\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"State_Name\"}, \"Name\": \"hcahps_states.State_Name\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"National Benchmark %\"}, \"Name\": \"_Measures.National Benchmark %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top-Box Score % by State'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 642,
+          "y": 252,
+          "z": 100,
+          "width": 622,
+          "height": 218,
+          "config": "{\"name\": \"bb434be2-6f05-54e0-9fb3-76b7fb713bb7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 642, \"y\": 252, \"z\": 100, \"width\": 622, \"height\": 218, \"tabOrder\": 100}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hospitals.CMS_Overall_Star_Rating\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Total Hospitals\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hospitals\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"CMS_Overall_Star_Rating\"}, \"Name\": \"hospitals.CMS_Overall_Star_Rating\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Total Hospitals\"}, \"Name\": \"_Measures.Total Hospitals\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Hospital Count by CMS Star Rating'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 642,
+          "y": 484,
+          "z": 110,
+          "width": 622,
+          "height": 220,
+          "config": "{\"name\": \"fb1c25c2-d940-5e2f-b51c-d2c6bff83e86\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 642, \"y\": 484, \"z\": 110, \"width\": 622, \"height\": 220, \"tabOrder\": 110}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"hospitals.Emergency_Services\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Top-Box Score %\"}, {\"queryRef\": \"_Measures.Bottom-Box Score %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"hospitals\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Emergency_Services\"}, \"Name\": \"hospitals.Emergency_Services\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top-Box Score %\"}, \"Name\": \"_Measures.Top-Box Score %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Bottom-Box Score %\"}, \"Name\": \"_Measures.Bottom-Box Score %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Emergency Services Impact on Experience'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}

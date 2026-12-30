@@ -1,0 +1,121 @@
+Facility_ID,Hospital_Name,City,State_Code,Region,Hospital_Type,Ownership,Emergency_Services,Bed_Count,Size_Tier,CMS_Overall_Star_Rating
+100001,Trinity Community Hospital,Syracuse,NY,Northeast,Acute Care Hospitals,Government - Local,Yes,318,Medium (150-399 beds),1
+100002,Highland Memorial Hospital,Everett,WA,West,Acute Care Hospitals,Proprietary,Yes,560,Large (400+ beds),2
+100003,Northstar Care Center,Harrisburg,PA,Northeast,Acute Care Hospitals,Government - Local,Yes,159,Medium (150-399 beds),4
+100004,Methodist Health System,Chicago,IL,Midwest,Acute Care Hospitals,Proprietary,Yes,331,Medium (150-399 beds),3
+100005,Pacific Clinic & Hospital,Los Angeles,CA,West,Acute Care Hospitals,Government - State,Yes,131,Small (<150 beds),4
+100006,Clearwater Health System,Jacksonville,FL,South,Acute Care Hospitals,Proprietary,Yes,310,Medium (150-399 beds),2
+100007,St. Jude Health System,San Antonio,TX,South,Acute Care Hospitals,Government - State,Yes,618,Large (400+ beds),1
+100008,Providence Care Center,Akron,OH,Midwest,Acute Care Hospitals,Government - Local,Yes,457,Large (400+ beds),3
+100009,Lakeside Community Hospital,Colorado Springs,CO,West,Acute Care Hospitals,Proprietary,Yes,190,Medium (150-399 beds),4
+100010,Valley View General Hospital,Syracuse,NY,Northeast,Acute Care Hospitals,Proprietary,Yes,455,Large (400+ beds),2
+100011,Methodist Regional Hospital,San Francisco,CA,West,Acute Care Hospitals,Government - Local,Yes,203,Medium (150-399 beds),4
+100012,Valley View Community Hospital,Orlando,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,163,Medium (150-399 beds),3
+100013,Heritage Community Hospital,Akron,OH,Midwest,Acute Care Hospitals,Proprietary,Yes,622,Large (400+ beds),1
+100014,Heritage Memorial Hospital,Cincinnati,OH,Midwest,Critical Access Hospitals,Proprietary,No,20,Small (<150 beds),2
+100015,Riverside Clinic & Hospital,Jacksonville,FL,South,Critical Access Hospitals,Voluntary non-profit - Private,Yes,26,Small (<150 beds),3
+100016,Valley View Memorial Hospital,Springfield,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,358,Medium (150-399 beds),4
+100017,Riverside Care Center,Cincinnati,OH,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,552,Large (400+ beds),4
+100018,Providence Medical Center,Aurora,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,177,Medium (150-399 beds),4
+100019,Riverside Regional Hospital,Charlotte,NC,South,Acute Care Hospitals,Proprietary,Yes,508,Large (400+ beds),1
+100020,Mercy Medical Center,Orlando,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,625,Large (400+ beds),2
+100021,Pioneer Health System,Rochester,NY,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,384,Medium (150-399 beds),2
+100022,Highland Clinic & Hospital,Naperville,IL,Midwest,Acute Care Hospitals,Government - State,Yes,640,Large (400+ beds),2
+100023,Evergreen Care Center,Tacoma,WA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,276,Medium (150-399 beds),5
+100024,Sacred Heart Care Center,Naperville,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,533,Large (400+ beds),2
+100025,Sacred Heart General Hospital,Boulder,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,No,352,Medium (150-399 beds),5
+100026,Presbyterian Memorial Hospital,Orlando,FL,South,Critical Access Hospitals,Proprietary,No,43,Small (<150 beds),2
+100027,Providence Community Hospital,Naperville,IL,Midwest,Critical Access Hospitals,Proprietary,No,18,Small (<150 beds),2
+100028,Pacific Regional Hospital,Orlando,FL,South,Critical Access Hospitals,Proprietary,Yes,40,Small (<150 beds),2
+100029,Harbor Medical Center,Orlando,FL,South,Acute Care Hospitals,Government - State,Yes,484,Large (400+ beds),2
+100030,Pioneer Memorial Hospital,Boulder,CO,West,Acute Care Hospitals,Government - Local,Yes,409,Large (400+ beds),3
+100031,Valley View Clinic & Hospital,Allentown,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,602,Large (400+ beds),3
+100032,Northstar Clinic & Hospital,Asheville,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,223,Medium (150-399 beds),5
+100033,Lakeside General Hospital,New York,NY,Northeast,Acute Care Hospitals,Government - State,Yes,590,Large (400+ beds),2
+100034,Unity Community Hospital,Houston,TX,South,Acute Care Hospitals,Government - Local,Yes,526,Large (400+ beds),3
+100035,Providence Memorial Hospital,Philadelphia,PA,Northeast,Acute Care Hospitals,Government - State,Yes,477,Large (400+ beds),4
+100036,St. Jude General Hospital,Aurora,IL,Midwest,Acute Care Hospitals,Government - Local,Yes,437,Large (400+ beds),1
+100037,Presbyterian Medical Center,Columbus,OH,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,398,Medium (150-399 beds),4
+100038,Summit Health System,Peoria,IL,Midwest,Critical Access Hospitals,Voluntary non-profit - Private,Yes,38,Small (<150 beds),4
+100039,Summit General Hospital,Columbus,OH,Midwest,Critical Access Hospitals,Voluntary non-profit - Private,Yes,39,Small (<150 beds),4
+100040,Cedar Grove Health System,Tampa,FL,South,Acute Care Hospitals,Proprietary,Yes,272,Medium (150-399 beds),3
+100041,Pacific Health System,Seattle,WA,West,Acute Care Hospitals,Government - Local,Yes,643,Large (400+ beds),3
+100042,Beacon Regional Hospital,Pittsburgh,PA,Northeast,Critical Access Hospitals,Voluntary non-profit - Private,No,29,Small (<150 beds),4
+100043,Heritage Medical Center,Colorado Springs,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,466,Large (400+ beds),3
+100044,Unity Health System,Allentown,PA,Northeast,Acute Care Hospitals,Government - Local,No,181,Medium (150-399 beds),2
+100045,Crossroads Clinic & Hospital,Houston,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,488,Large (400+ beds),5
+100046,Providence Regional Hospital,Aurora,IL,Midwest,Acute Care Hospitals,Government - Local,Yes,175,Medium (150-399 beds),3
+100047,Valley View Care Center,Bellevue,WA,West,Acute Care Hospitals,Government - Local,Yes,480,Large (400+ beds),1
+100048,St. Jude Care Center,Erie,PA,Northeast,Critical Access Hospitals,Voluntary non-profit - Private,No,41,Small (<150 beds),5
+100049,Beacon Health System,Tacoma,WA,West,Critical Access Hospitals,Voluntary non-profit - Private,Yes,45,Small (<150 beds),5
+100050,St. Jude Community Hospital,Pittsburgh,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,210,Medium (150-399 beds),3
+100051,Providence Health System,San Diego,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,326,Medium (150-399 beds),5
+100052,Highland Care Center,Pittsburgh,PA,Northeast,Acute Care Hospitals,Proprietary,Yes,341,Medium (150-399 beds),3
+100053,Evergreen Health System,Harrisburg,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,285,Medium (150-399 beds),5
+100054,Pacific Medical Center,San Antonio,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,395,Medium (150-399 beds),5
+100055,Summit Medical Center,Columbus,OH,Midwest,Acute Care Hospitals,Proprietary,Yes,411,Large (400+ beds),2
+100056,Oakridge Clinic & Hospital,Dallas,TX,South,Acute Care Hospitals,Government - Local,Yes,612,Large (400+ beds),2
+100057,Harbor Memorial Hospital,Charlotte,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,347,Medium (150-399 beds),4
+100058,Oakridge Memorial Hospital,Chicago,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,524,Large (400+ beds),3
+100059,Trinity Memorial Hospital,Los Angeles,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,392,Medium (150-399 beds),3
+100060,Beacon Memorial Hospital,Greensboro,NC,South,Critical Access Hospitals,Proprietary,Yes,31,Small (<150 beds),3
+100061,Evergreen Community Hospital,Chicago,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,539,Large (400+ beds),2
+100062,Oakridge Medical Center,Springfield,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,565,Large (400+ beds),4
+100063,Methodist General Hospital,Miami,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,622,Large (400+ beds),4
+100064,Mercy Memorial Hospital,Dallas,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,172,Medium (150-399 beds),5
+100065,Northstar General Hospital,Erie,PA,Northeast,Acute Care Hospitals,Proprietary,Yes,237,Medium (150-399 beds),1
+100066,Lakeside Care Center,Allentown,PA,Northeast,Acute Care Hospitals,Proprietary,Yes,677,Large (400+ beds),1
+100067,Clearwater Community Hospital,Albany,NY,Northeast,Acute Care Hospitals,Government - Local,Yes,382,Medium (150-399 beds),3
+100068,Cedar Grove Clinic & Hospital,San Jose,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,611,Large (400+ beds),3
+100069,Methodist Memorial Hospital,Houston,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,361,Medium (150-399 beds),4
+100070,Sacred Heart Community Hospital,Boulder,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,No,230,Medium (150-399 beds),5
+100071,Heritage Clinic & Hospital,Peoria,IL,Midwest,Critical Access Hospitals,Voluntary non-profit - Private,No,26,Small (<150 beds),5
+100072,Pacific Community Hospital,Aurora,CO,West,Acute Care Hospitals,Government - Local,Yes,440,Large (400+ beds),3
+100073,Trinity Regional Hospital,Philadelphia,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,331,Medium (150-399 beds),4
+100074,Clearwater Medical Center,Naperville,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,643,Large (400+ beds),2
+100075,Lakeside Medical Center,Pittsburgh,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,394,Medium (150-399 beds),5
+100076,St. Jude Clinic & Hospital,Orlando,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,261,Medium (150-399 beds),2
+100077,Heritage General Hospital,San Antonio,TX,South,Critical Access Hospitals,Government - Local,No,34,Small (<150 beds),5
+100078,Harbor Regional Hospital,Greensboro,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,295,Medium (150-399 beds),3
+100079,Unity Memorial Hospital,Fort Worth,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,355,Medium (150-399 beds),3
+100080,Mercy Regional Hospital,Jacksonville,FL,South,Acute Care Hospitals,Proprietary,Yes,385,Medium (150-399 beds),1
+100081,Northstar Community Hospital,Aurora,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,531,Large (400+ beds),4
+100082,Summit Regional Hospital,Allentown,PA,Northeast,Critical Access Hospitals,Voluntary non-profit - Private,Yes,20,Small (<150 beds),4
+100083,Summit Clinic & Hospital,San Jose,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,416,Large (400+ beds),4
+100084,Evergreen Regional Hospital,Houston,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,671,Large (400+ beds),3
+100085,Cedar Grove Community Hospital,San Francisco,CA,West,Acute Care Hospitals,Government - Local,Yes,563,Large (400+ beds),2
+100086,Clearwater Clinic & Hospital,Tampa,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,587,Large (400+ beds),2
+100087,Sacred Heart Health System,San Antonio,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,554,Large (400+ beds),2
+100088,Valley View Regional Hospital,Charlotte,NC,South,Acute Care Hospitals,Government - Local,Yes,241,Medium (150-399 beds),4
+100089,St. Jude Regional Hospital,Sacramento,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,449,Large (400+ beds),2
+100090,Lakeside Health System,Miami,FL,South,Acute Care Hospitals,Government - State,Yes,301,Medium (150-399 beds),4
+100091,Riverside General Hospital,Colorado Springs,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,398,Medium (150-399 beds),5
+100092,Pacific Memorial Hospital,Austin,TX,South,Acute Care Hospitals,Government - State,Yes,162,Medium (150-399 beds),3
+100093,Highland Medical Center,Greensboro,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,609,Large (400+ beds),5
+100094,Northstar Health System,Houston,TX,South,Critical Access Hospitals,Government - State,Yes,43,Small (<150 beds),4
+100095,Harbor Community Hospital,Bellevue,WA,West,Acute Care Hospitals,Proprietary,Yes,171,Medium (150-399 beds),3
+100096,Methodist Care Center,Sacramento,CA,West,Critical Access Hospitals,Voluntary non-profit - Private,Yes,43,Small (<150 beds),4
+100097,Highland General Hospital,Naperville,IL,Midwest,Acute Care Hospitals,Proprietary,Yes,642,Large (400+ beds),1
+100098,Crossroads Memorial Hospital,Spokane,WA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,197,Medium (150-399 beds),3
+100099,Riverside Community Hospital,Harrisburg,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,131,Small (<150 beds),4
+100100,Riverside Medical Center,St. Petersburg,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,335,Medium (150-399 beds),2
+100101,Crossroads Regional Hospital,Pittsburgh,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,326,Medium (150-399 beds),5
+100102,Crossroads Health System,Aurora,CO,West,Critical Access Hospitals,Proprietary,No,29,Small (<150 beds),3
+100103,Methodist Clinic & Hospital,Albany,NY,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,126,Small (<150 beds),4
+100104,Harbor Clinic & Hospital,Fort Worth,TX,South,Critical Access Hospitals,Voluntary non-profit - Private,No,33,Small (<150 beds),4
+100105,Unity Care Center,San Jose,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,642,Large (400+ beds),5
+100106,Evergreen Clinic & Hospital,Rochester,NY,Northeast,Acute Care Hospitals,Proprietary,Yes,675,Large (400+ beds),1
+100107,Evergreen Medical Center,Chicago,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,520,Large (400+ beds),3
+100108,Heritage Health System,San Jose,CA,West,Acute Care Hospitals,Government - Local,Yes,654,Large (400+ beds),3
+100109,Oakridge General Hospital,Everett,WA,West,Acute Care Hospitals,Government - Local,Yes,348,Medium (150-399 beds),4
+100110,Methodist Community Hospital,Everett,WA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,436,Large (400+ beds),4
+100111,Providence Clinic & Hospital,Austin,TX,South,Acute Care Hospitals,Government - State,Yes,441,Large (400+ beds),2
+100112,Summit Care Center,Fort Worth,TX,South,Acute Care Hospitals,Proprietary,Yes,140,Small (<150 beds),2
+100113,Methodist Medical Center,Asheville,NC,South,Critical Access Hospitals,Government - Local,No,32,Small (<150 beds),2
+100114,Pioneer Regional Hospital,Cleveland,OH,Midwest,Critical Access Hospitals,Voluntary non-profit - Private,Yes,31,Small (<150 beds),5
+100115,Highland Regional Hospital,San Diego,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,232,Medium (150-399 beds),5
+100116,Evergreen Memorial Hospital,Raleigh,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,124,Small (<150 beds),4
+100117,Presbyterian Clinic & Hospital,Durham,NC,South,Critical Access Hospitals,Voluntary non-profit - Private,Yes,44,Small (<150 beds),5
+100118,Northstar Memorial Hospital,Naperville,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,122,Small (<150 beds),4
+100119,Harbor Health System,Chicago,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,149,Small (<150 beds),2
+100120,Lakeside Regional Hospital,Tacoma,WA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,493,Large (400+ beds),2

@@ -1,0 +1,80 @@
+table hospitals
+	lineageTag: 39966841-4341-54f2-a270-37261337650b
+
+	column Facility_ID
+		dataType: string
+		lineageTag: 20b16dc3-12dd-5322-8dab-79f2be0e3023
+		summarizeBy: none
+		sourceColumn: Facility_ID
+
+	column Hospital_Name
+		dataType: string
+		lineageTag: 028f45c5-2bb6-5354-987c-0fdf0eda2d4e
+		summarizeBy: none
+		sourceColumn: Hospital_Name
+
+	column City
+		dataType: string
+		lineageTag: 0146f5b3-da8f-5636-b031-0a7ab3224209
+		summarizeBy: none
+		sourceColumn: City
+
+	column State_Code
+		dataType: string
+		lineageTag: b12e8a05-6cf9-5eb6-a4b0-c64b54dc70ba
+		summarizeBy: none
+		sourceColumn: State_Code
+
+	column Region
+		dataType: string
+		lineageTag: ba5130d5-61e5-5513-b11f-b9eb72c9e928
+		summarizeBy: none
+		sourceColumn: Region
+
+	column Hospital_Type
+		dataType: string
+		lineageTag: fb828d3a-2736-57ae-95da-14f789ec4ac1
+		summarizeBy: none
+		sourceColumn: Hospital_Type
+
+	column Ownership
+		dataType: string
+		lineageTag: 5fcd4fab-806c-58ec-b510-0cc35b3ef235
+		summarizeBy: none
+		sourceColumn: Ownership
+
+	column Emergency_Services
+		dataType: string
+		lineageTag: c63c3a3c-8d08-5b1d-bc5c-ea3968a8590f
+		summarizeBy: none
+		sourceColumn: Emergency_Services
+
+	column Bed_Count
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 974a1a5e-56d9-5e1b-9cb3-5dd117d40025
+		summarizeBy: sum
+		sourceColumn: Bed_Count
+
+	column Size_Tier
+		dataType: string
+		lineageTag: f6fed4d1-5586-57af-bfb7-224ec4114fb7
+		summarizeBy: none
+		sourceColumn: Size_Tier
+
+	column CMS_Overall_Star_Rating
+		dataType: int64
+		formatString: 0
+		lineageTag: c0ab5c88-99e2-53ba-b312-d9b339869c62
+		summarizeBy: average
+		sourceColumn: CMS_Overall_Star_Rating
+
+	partition hospitals = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolderPath & "\hospitals.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"Facility_ID", type text}, {"Hospital_Name", type text}, {"City", type text}, {"State_Code", type text}, {"Region", type text}, {"Hospital_Type", type text}, {"Ownership", type text}, {"Emergency_Services", type text}, {"Bed_Count", Int64.Type}, {"Size_Tier", type text}, {"CMS_Overall_Star_Rating", Int64.Type}})
+				in
+				    Typed

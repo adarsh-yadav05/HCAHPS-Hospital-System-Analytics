@@ -1,0 +1,11 @@
+Measure_ID,Measure_Name,Measure_Description,Domain,National_Benchmark_Pct,Sort_Order
+H_COMP_1,Nurse Communication,Nurses always communicated well with patients,Clinical Communication,79.0,1
+H_COMP_2,Doctor Communication,Doctors always communicated well with patients,Clinical Communication,80.0,2
+H_COMP_3,Staff Responsiveness,Patients always received help as soon as wanted,Clinical Communication,65.0,3
+H_COMP_5,Medicine Communication,Staff always explained medicines before giving them,Clinical Communication,62.0,4
+H_COMP_6,Discharge Information,Patients were given information about recovery at home,Discharge & Transition,86.0,5
+H_COMP_7,Care Transition,Patients strongly agreed they understood their care at discharge,Discharge & Transition,51.0,6
+H_CLEAN,Hospital Cleanliness,Patient room and bathroom were always clean,Care Environment,72.0,7
+H_QUIET,Hospital Quietness,Area around patient room was always quiet at night,Care Environment,60.0,8
+H_HSP_RATING,Overall Rating (9-10),Patients gave hospital a rating of 9 or 10 out of 10,Overall Experience,70.0,9
+H_RECMND,Recommend Hospital,Patients would definitely recommend the hospital,Overall Experience,69.0,10
