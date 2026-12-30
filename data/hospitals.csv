@@ -1,121 +1,121 @@
-Facility_ID,Hospital_Name,City,State_Code,Region,Hospital_Type,Ownership,Emergency_Services,Bed_Count,Size_Tier,CMS_Overall_Star_Rating
-100001,Trinity Community Hospital,Syracuse,NY,Northeast,Acute Care Hospitals,Government - Local,Yes,318,Medium (150-399 beds),1
-100002,Highland Memorial Hospital,Everett,WA,West,Acute Care Hospitals,Proprietary,Yes,560,Large (400+ beds),2
-100003,Northstar Care Center,Harrisburg,PA,Northeast,Acute Care Hospitals,Government - Local,Yes,159,Medium (150-399 beds),4
-100004,Methodist Health System,Chicago,IL,Midwest,Acute Care Hospitals,Proprietary,Yes,331,Medium (150-399 beds),3
-100005,Pacific Clinic & Hospital,Los Angeles,CA,West,Acute Care Hospitals,Government - State,Yes,131,Small (<150 beds),4
-100006,Clearwater Health System,Jacksonville,FL,South,Acute Care Hospitals,Proprietary,Yes,310,Medium (150-399 beds),2
-100007,St. Jude Health System,San Antonio,TX,South,Acute Care Hospitals,Government - State,Yes,618,Large (400+ beds),1
-100008,Providence Care Center,Akron,OH,Midwest,Acute Care Hospitals,Government - Local,Yes,457,Large (400+ beds),3
-100009,Lakeside Community Hospital,Colorado Springs,CO,West,Acute Care Hospitals,Proprietary,Yes,190,Medium (150-399 beds),4
-100010,Valley View General Hospital,Syracuse,NY,Northeast,Acute Care Hospitals,Proprietary,Yes,455,Large (400+ beds),2
-100011,Methodist Regional Hospital,San Francisco,CA,West,Acute Care Hospitals,Government - Local,Yes,203,Medium (150-399 beds),4
-100012,Valley View Community Hospital,Orlando,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,163,Medium (150-399 beds),3
-100013,Heritage Community Hospital,Akron,OH,Midwest,Acute Care Hospitals,Proprietary,Yes,622,Large (400+ beds),1
-100014,Heritage Memorial Hospital,Cincinnati,OH,Midwest,Critical Access Hospitals,Proprietary,No,20,Small (<150 beds),2
-100015,Riverside Clinic & Hospital,Jacksonville,FL,South,Critical Access Hospitals,Voluntary non-profit - Private,Yes,26,Small (<150 beds),3
-100016,Valley View Memorial Hospital,Springfield,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,358,Medium (150-399 beds),4
-100017,Riverside Care Center,Cincinnati,OH,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,552,Large (400+ beds),4
-100018,Providence Medical Center,Aurora,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,177,Medium (150-399 beds),4
-100019,Riverside Regional Hospital,Charlotte,NC,South,Acute Care Hospitals,Proprietary,Yes,508,Large (400+ beds),1
-100020,Mercy Medical Center,Orlando,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,625,Large (400+ beds),2
-100021,Pioneer Health System,Rochester,NY,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,384,Medium (150-399 beds),2
-100022,Highland Clinic & Hospital,Naperville,IL,Midwest,Acute Care Hospitals,Government - State,Yes,640,Large (400+ beds),2
-100023,Evergreen Care Center,Tacoma,WA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,276,Medium (150-399 beds),5
-100024,Sacred Heart Care Center,Naperville,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,533,Large (400+ beds),2
-100025,Sacred Heart General Hospital,Boulder,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,No,352,Medium (150-399 beds),5
-100026,Presbyterian Memorial Hospital,Orlando,FL,South,Critical Access Hospitals,Proprietary,No,43,Small (<150 beds),2
-100027,Providence Community Hospital,Naperville,IL,Midwest,Critical Access Hospitals,Proprietary,No,18,Small (<150 beds),2
-100028,Pacific Regional Hospital,Orlando,FL,South,Critical Access Hospitals,Proprietary,Yes,40,Small (<150 beds),2
-100029,Harbor Medical Center,Orlando,FL,South,Acute Care Hospitals,Government - State,Yes,484,Large (400+ beds),2
-100030,Pioneer Memorial Hospital,Boulder,CO,West,Acute Care Hospitals,Government - Local,Yes,409,Large (400+ beds),3
-100031,Valley View Clinic & Hospital,Allentown,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,602,Large (400+ beds),3
-100032,Northstar Clinic & Hospital,Asheville,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,223,Medium (150-399 beds),5
-100033,Lakeside General Hospital,New York,NY,Northeast,Acute Care Hospitals,Government - State,Yes,590,Large (400+ beds),2
-100034,Unity Community Hospital,Houston,TX,South,Acute Care Hospitals,Government - Local,Yes,526,Large (400+ beds),3
-100035,Providence Memorial Hospital,Philadelphia,PA,Northeast,Acute Care Hospitals,Government - State,Yes,477,Large (400+ beds),4
-100036,St. Jude General Hospital,Aurora,IL,Midwest,Acute Care Hospitals,Government - Local,Yes,437,Large (400+ beds),1
-100037,Presbyterian Medical Center,Columbus,OH,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,398,Medium (150-399 beds),4
-100038,Summit Health System,Peoria,IL,Midwest,Critical Access Hospitals,Voluntary non-profit - Private,Yes,38,Small (<150 beds),4
-100039,Summit General Hospital,Columbus,OH,Midwest,Critical Access Hospitals,Voluntary non-profit - Private,Yes,39,Small (<150 beds),4
-100040,Cedar Grove Health System,Tampa,FL,South,Acute Care Hospitals,Proprietary,Yes,272,Medium (150-399 beds),3
-100041,Pacific Health System,Seattle,WA,West,Acute Care Hospitals,Government - Local,Yes,643,Large (400+ beds),3
-100042,Beacon Regional Hospital,Pittsburgh,PA,Northeast,Critical Access Hospitals,Voluntary non-profit - Private,No,29,Small (<150 beds),4
-100043,Heritage Medical Center,Colorado Springs,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,466,Large (400+ beds),3
-100044,Unity Health System,Allentown,PA,Northeast,Acute Care Hospitals,Government - Local,No,181,Medium (150-399 beds),2
-100045,Crossroads Clinic & Hospital,Houston,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,488,Large (400+ beds),5
-100046,Providence Regional Hospital,Aurora,IL,Midwest,Acute Care Hospitals,Government - Local,Yes,175,Medium (150-399 beds),3
-100047,Valley View Care Center,Bellevue,WA,West,Acute Care Hospitals,Government - Local,Yes,480,Large (400+ beds),1
-100048,St. Jude Care Center,Erie,PA,Northeast,Critical Access Hospitals,Voluntary non-profit - Private,No,41,Small (<150 beds),5
-100049,Beacon Health System,Tacoma,WA,West,Critical Access Hospitals,Voluntary non-profit - Private,Yes,45,Small (<150 beds),5
-100050,St. Jude Community Hospital,Pittsburgh,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,210,Medium (150-399 beds),3
-100051,Providence Health System,San Diego,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,326,Medium (150-399 beds),5
-100052,Highland Care Center,Pittsburgh,PA,Northeast,Acute Care Hospitals,Proprietary,Yes,341,Medium (150-399 beds),3
-100053,Evergreen Health System,Harrisburg,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,285,Medium (150-399 beds),5
-100054,Pacific Medical Center,San Antonio,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,395,Medium (150-399 beds),5
-100055,Summit Medical Center,Columbus,OH,Midwest,Acute Care Hospitals,Proprietary,Yes,411,Large (400+ beds),2
-100056,Oakridge Clinic & Hospital,Dallas,TX,South,Acute Care Hospitals,Government - Local,Yes,612,Large (400+ beds),2
-100057,Harbor Memorial Hospital,Charlotte,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,347,Medium (150-399 beds),4
-100058,Oakridge Memorial Hospital,Chicago,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,524,Large (400+ beds),3
-100059,Trinity Memorial Hospital,Los Angeles,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,392,Medium (150-399 beds),3
-100060,Beacon Memorial Hospital,Greensboro,NC,South,Critical Access Hospitals,Proprietary,Yes,31,Small (<150 beds),3
-100061,Evergreen Community Hospital,Chicago,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,539,Large (400+ beds),2
-100062,Oakridge Medical Center,Springfield,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,565,Large (400+ beds),4
-100063,Methodist General Hospital,Miami,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,622,Large (400+ beds),4
-100064,Mercy Memorial Hospital,Dallas,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,172,Medium (150-399 beds),5
-100065,Northstar General Hospital,Erie,PA,Northeast,Acute Care Hospitals,Proprietary,Yes,237,Medium (150-399 beds),1
-100066,Lakeside Care Center,Allentown,PA,Northeast,Acute Care Hospitals,Proprietary,Yes,677,Large (400+ beds),1
-100067,Clearwater Community Hospital,Albany,NY,Northeast,Acute Care Hospitals,Government - Local,Yes,382,Medium (150-399 beds),3
-100068,Cedar Grove Clinic & Hospital,San Jose,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,611,Large (400+ beds),3
-100069,Methodist Memorial Hospital,Houston,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,361,Medium (150-399 beds),4
-100070,Sacred Heart Community Hospital,Boulder,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,No,230,Medium (150-399 beds),5
-100071,Heritage Clinic & Hospital,Peoria,IL,Midwest,Critical Access Hospitals,Voluntary non-profit - Private,No,26,Small (<150 beds),5
-100072,Pacific Community Hospital,Aurora,CO,West,Acute Care Hospitals,Government - Local,Yes,440,Large (400+ beds),3
-100073,Trinity Regional Hospital,Philadelphia,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,331,Medium (150-399 beds),4
-100074,Clearwater Medical Center,Naperville,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,643,Large (400+ beds),2
-100075,Lakeside Medical Center,Pittsburgh,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,394,Medium (150-399 beds),5
-100076,St. Jude Clinic & Hospital,Orlando,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,261,Medium (150-399 beds),2
-100077,Heritage General Hospital,San Antonio,TX,South,Critical Access Hospitals,Government - Local,No,34,Small (<150 beds),5
-100078,Harbor Regional Hospital,Greensboro,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,295,Medium (150-399 beds),3
-100079,Unity Memorial Hospital,Fort Worth,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,355,Medium (150-399 beds),3
-100080,Mercy Regional Hospital,Jacksonville,FL,South,Acute Care Hospitals,Proprietary,Yes,385,Medium (150-399 beds),1
-100081,Northstar Community Hospital,Aurora,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,531,Large (400+ beds),4
-100082,Summit Regional Hospital,Allentown,PA,Northeast,Critical Access Hospitals,Voluntary non-profit - Private,Yes,20,Small (<150 beds),4
-100083,Summit Clinic & Hospital,San Jose,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,416,Large (400+ beds),4
-100084,Evergreen Regional Hospital,Houston,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,671,Large (400+ beds),3
-100085,Cedar Grove Community Hospital,San Francisco,CA,West,Acute Care Hospitals,Government - Local,Yes,563,Large (400+ beds),2
-100086,Clearwater Clinic & Hospital,Tampa,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,587,Large (400+ beds),2
-100087,Sacred Heart Health System,San Antonio,TX,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,554,Large (400+ beds),2
-100088,Valley View Regional Hospital,Charlotte,NC,South,Acute Care Hospitals,Government - Local,Yes,241,Medium (150-399 beds),4
-100089,St. Jude Regional Hospital,Sacramento,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,449,Large (400+ beds),2
-100090,Lakeside Health System,Miami,FL,South,Acute Care Hospitals,Government - State,Yes,301,Medium (150-399 beds),4
-100091,Riverside General Hospital,Colorado Springs,CO,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,398,Medium (150-399 beds),5
-100092,Pacific Memorial Hospital,Austin,TX,South,Acute Care Hospitals,Government - State,Yes,162,Medium (150-399 beds),3
-100093,Highland Medical Center,Greensboro,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,609,Large (400+ beds),5
-100094,Northstar Health System,Houston,TX,South,Critical Access Hospitals,Government - State,Yes,43,Small (<150 beds),4
-100095,Harbor Community Hospital,Bellevue,WA,West,Acute Care Hospitals,Proprietary,Yes,171,Medium (150-399 beds),3
-100096,Methodist Care Center,Sacramento,CA,West,Critical Access Hospitals,Voluntary non-profit - Private,Yes,43,Small (<150 beds),4
-100097,Highland General Hospital,Naperville,IL,Midwest,Acute Care Hospitals,Proprietary,Yes,642,Large (400+ beds),1
-100098,Crossroads Memorial Hospital,Spokane,WA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,197,Medium (150-399 beds),3
-100099,Riverside Community Hospital,Harrisburg,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,131,Small (<150 beds),4
-100100,Riverside Medical Center,St. Petersburg,FL,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,335,Medium (150-399 beds),2
-100101,Crossroads Regional Hospital,Pittsburgh,PA,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,326,Medium (150-399 beds),5
-100102,Crossroads Health System,Aurora,CO,West,Critical Access Hospitals,Proprietary,No,29,Small (<150 beds),3
-100103,Methodist Clinic & Hospital,Albany,NY,Northeast,Acute Care Hospitals,Voluntary non-profit - Private,Yes,126,Small (<150 beds),4
-100104,Harbor Clinic & Hospital,Fort Worth,TX,South,Critical Access Hospitals,Voluntary non-profit - Private,No,33,Small (<150 beds),4
-100105,Unity Care Center,San Jose,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,642,Large (400+ beds),5
-100106,Evergreen Clinic & Hospital,Rochester,NY,Northeast,Acute Care Hospitals,Proprietary,Yes,675,Large (400+ beds),1
-100107,Evergreen Medical Center,Chicago,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,520,Large (400+ beds),3
-100108,Heritage Health System,San Jose,CA,West,Acute Care Hospitals,Government - Local,Yes,654,Large (400+ beds),3
-100109,Oakridge General Hospital,Everett,WA,West,Acute Care Hospitals,Government - Local,Yes,348,Medium (150-399 beds),4
-100110,Methodist Community Hospital,Everett,WA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,436,Large (400+ beds),4
-100111,Providence Clinic & Hospital,Austin,TX,South,Acute Care Hospitals,Government - State,Yes,441,Large (400+ beds),2
-100112,Summit Care Center,Fort Worth,TX,South,Acute Care Hospitals,Proprietary,Yes,140,Small (<150 beds),2
-100113,Methodist Medical Center,Asheville,NC,South,Critical Access Hospitals,Government - Local,No,32,Small (<150 beds),2
-100114,Pioneer Regional Hospital,Cleveland,OH,Midwest,Critical Access Hospitals,Voluntary non-profit - Private,Yes,31,Small (<150 beds),5
-100115,Highland Regional Hospital,San Diego,CA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,232,Medium (150-399 beds),5
-100116,Evergreen Memorial Hospital,Raleigh,NC,South,Acute Care Hospitals,Voluntary non-profit - Private,Yes,124,Small (<150 beds),4
-100117,Presbyterian Clinic & Hospital,Durham,NC,South,Critical Access Hospitals,Voluntary non-profit - Private,Yes,44,Small (<150 beds),5
-100118,Northstar Memorial Hospital,Naperville,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,122,Small (<150 beds),4
-100119,Harbor Health System,Chicago,IL,Midwest,Acute Care Hospitals,Voluntary non-profit - Private,Yes,149,Small (<150 beds),2
-100120,Lakeside Regional Hospital,Tacoma,WA,West,Acute Care Hospitals,Voluntary non-profit - Private,Yes,493,Large (400+ beds),2
+Facility_ID,Hospital_Name,City,State_Code,Region,Hospital_Type,Ownership,Emergency_Services,Bed_Count,Size_Tier,NABH_Overall_Star_Rating
+100001,Malabar General Hospital,Thane,MH,West,Multi-Speciality Hospitals,Government - State,Yes,318,Medium (150-399 beds),2
+100002,Vindhya Trust Hospital,Sambalpur,OD,East,District & Rural Hospitals,Private Corporate,Yes,131,Small (<150 beds),2
+100003,Lotus Health City,Siliguri,WB,East,District & Rural Hospitals,Government - State,Yes,85,Small (<150 beds),3
+100004,Saraswati Memorial Hospital,Kochi,KL,South,Multi-Speciality Hospitals,Private Corporate,Yes,225,Medium (150-399 beds),4
+100005,Sahyadri General Hospital,Ghaziabad,DL,North,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,602,Large (400+ beds),1
+100006,Pragati Medical Centre,Mysuru,KA,South,Multi-Speciality Hospitals,Government - State,Yes,254,Medium (150-399 beds),3
+100007,Kalinga Multi-Speciality Hospital,Bengaluru,KA,South,District & Rural Hospitals,Private Corporate,Yes,125,Small (<150 beds),3
+100008,Nilgiri Trust Hospital,Kota,RJ,North,Multi-Speciality Hospitals,Government - Central,Yes,543,Large (400+ beds),4
+100009,Swasthya Medical Centre,Rourkela,OD,East,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,373,Medium (150-399 beds),3
+100010,Arogya General Hospital,Sambalpur,OD,East,Multi-Speciality Hospitals,Government - State,Yes,676,Large (400+ beds),1
+100011,Suryodaya Trust Hospital,Kota,RJ,North,Multi-Speciality Hospitals,Private Corporate,Yes,203,Medium (150-399 beds),3
+100012,Deccan General Hospital,Mysuru,KA,South,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,163,Medium (150-399 beds),5
+100013,Sanjeevani General Hospital,Ghaziabad,DL,North,Multi-Speciality Hospitals,Government - Central,Yes,622,Large (400+ beds),1
+100014,Sanjeevani Trust Hospital,Noida,DL,North,District & Rural Hospitals,Private Corporate,No,48,Small (<150 beds),2
+100015,Kaveri Health City,Hubballi,KA,South,District & Rural Hospitals,Charitable Trust / Non-Profit,Yes,74,Small (<150 beds),5
+100016,Deccan Trust Hospital,Asansol,WB,East,Multi-Speciality Hospitals,Private Corporate,Yes,358,Medium (150-399 beds),3
+100017,Kaveri Memorial Hospital,Noida,DL,North,Multi-Speciality Hospitals,Private Corporate,Yes,552,Large (400+ beds),3
+100018,Navjeevan Multi-Speciality Hospital,Howrah,WB,East,Multi-Speciality Hospitals,Private Corporate,Yes,177,Medium (150-399 beds),4
+100019,Kaveri Super Speciality Hospital,Jaipur,RJ,North,Multi-Speciality Hospitals,Government - Central,Yes,508,Large (400+ beds),1
+100020,Shanti Multi-Speciality Hospital,Mysuru,KA,South,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,625,Large (400+ beds),4
+100021,Vaishali Heart & Care Institute,Nagpur,MH,West,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,384,Medium (150-399 beds),4
+100022,Vindhya Health City,Siliguri,WB,East,Multi-Speciality Hospitals,Government - State,Yes,640,Large (400+ beds),1
+100023,Kalinga Memorial Hospital,Rourkela,OD,East,Multi-Speciality Hospitals,Private Corporate,Yes,276,Medium (150-399 beds),3
+100024,Lotus Memorial Hospital,Siliguri,WB,East,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,533,Large (400+ beds),2
+100025,Lotus Medical Centre,Agra,UP,North,Multi-Speciality Hospitals,Private Corporate,No,352,Medium (150-399 beds),2
+100026,Swasthya Trust Hospital,Mysuru,KA,South,District & Rural Hospitals,Private Corporate,No,140,Small (<150 beds),4
+100027,Navjeevan General Hospital,Siliguri,WB,East,District & Rural Hospitals,Government - Central,No,40,Small (<150 beds),2
+100028,Suryodaya Super Speciality Hospital,Mysuru,KA,South,District & Rural Hospitals,Private Corporate,Yes,131,Small (<150 beds),4
+100029,Saraswati Multi-Speciality Hospital,Mysuru,KA,South,Multi-Speciality Hospitals,Government - State,Yes,484,Large (400+ beds),3
+100030,Vaishali Trust Hospital,Agra,UP,North,Multi-Speciality Hospitals,Government - State,Yes,409,Large (400+ beds),1
+100031,Deccan Health City,Vadodara,GJ,West,Multi-Speciality Hospitals,Private Corporate,Yes,602,Large (400+ beds),2
+100032,Bharat Health City,Ajmer,RJ,North,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,223,Medium (150-399 beds),4
+100033,Aravalli Medical Centre,Mumbai,MH,West,Multi-Speciality Hospitals,Government - State,Yes,590,Large (400+ beds),2
+100034,Indraprastha General Hospital,Chennai,TN,South,Multi-Speciality Hospitals,Government - State,Yes,526,Large (400+ beds),4
+100035,Navjeevan Trust Hospital,Ahmedabad,GJ,West,Multi-Speciality Hospitals,Government - State,Yes,477,Large (400+ beds),3
+100036,Arogya Medical Centre,Howrah,WB,East,Multi-Speciality Hospitals,Government - State,Yes,437,Large (400+ beds),1
+100037,Aravalli General Hospital,New Delhi,DL,North,Multi-Speciality Hospitals,Private Corporate,Yes,362,Medium (150-399 beds),3
+100038,Swasthya Memorial Hospital,Coimbatore,TN,South,Multi-Speciality Hospitals,Private Corporate,Yes,506,Large (400+ beds),2
+100039,Malabar Trust Hospital,Pune,MH,West,Multi-Speciality Hospitals,Private Corporate,Yes,216,Medium (150-399 beds),2
+100040,Narmada Heart & Care Institute,Gurugram,DL,North,Multi-Speciality Hospitals,Government - State,Yes,300,Medium (150-399 beds),1
+100041,Indraprastha Health City,Gandhinagar,GJ,West,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,389,Medium (150-399 beds),5
+100042,Nilgiri General Hospital,Gandhinagar,GJ,West,Multi-Speciality Hospitals,Government - State,Yes,216,Medium (150-399 beds),4
+100043,Lotus Trust Hospital,Jaipur,RJ,North,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,204,Medium (150-399 beds),3
+100044,Bharat Heart & Care Institute,Prayagraj,UP,North,Multi-Speciality Hospitals,Government - Central,Yes,122,Small (<150 beds),1
+100045,Sahyadri Memorial Hospital,Kochi,KL,South,District & Rural Hospitals,Private Corporate,No,95,Small (<150 beds),5
+100046,Deccan Memorial Hospital,Kochi,KL,South,District & Rural Hospitals,Charitable Trust / Non-Profit,Yes,94,Small (<150 beds),5
+100047,Shanti Health City,Salem,TN,South,Multi-Speciality Hospitals,Private Corporate,Yes,182,Medium (150-399 beds),3
+100048,Sahyadri Multi-Speciality Hospital,Varanasi,UP,North,District & Rural Hospitals,Private Corporate,Yes,101,Small (<150 beds),3
+100049,Swasthya Heart & Care Institute,Salem,TN,South,District & Rural Hospitals,Private Corporate,Yes,45,Small (<150 beds),5
+100050,Suryodaya Heart & Care Institute,Kottayam,KL,South,Multi-Speciality Hospitals,Private Corporate,Yes,210,Medium (150-399 beds),3
+100051,Sahyadri Heart & Care Institute,Thiruvananthapuram,KL,South,Multi-Speciality Hospitals,Private Corporate,Yes,529,Large (400+ beds),4
+100052,Pragati Memorial Hospital,Mumbai,MH,West,Multi-Speciality Hospitals,Government - State,Yes,598,Large (400+ beds),4
+100053,Vindhya Heart & Care Institute,Howrah,WB,East,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,376,Medium (150-399 beds),4
+100054,Lotus Super Speciality Hospital,Mysuru,KA,South,District & Rural Hospitals,Private Corporate,Yes,70,Small (<150 beds),5
+100055,Ashirwad Super Speciality Hospital,Kozhikode,KL,South,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,409,Large (400+ beds),4
+100056,Deccan Super Speciality Hospital,Bengaluru,KA,South,Multi-Speciality Hospitals,Private Corporate,Yes,295,Medium (150-399 beds),3
+100057,Vindhya Multi-Speciality Hospital,Surat,GJ,West,Multi-Speciality Hospitals,Private Corporate,Yes,479,Large (400+ beds),1
+100058,Suryodaya Health City,Madurai,TN,South,District & Rural Hospitals,Government - Central,Yes,128,Small (<150 beds),4
+100059,Ashirwad Heart & Care Institute,Kolkata,WB,East,District & Rural Hospitals,Government - Central,Yes,110,Small (<150 beds),2
+100060,Shanti Super Speciality Hospital,Tiruchirappalli,TN,South,District & Rural Hospitals,Private Corporate,Yes,65,Small (<150 beds),4
+100061,Nilgiri Health City,Gurugram,DL,North,Multi-Speciality Hospitals,Private Corporate,Yes,388,Medium (150-399 beds),5
+100062,Sahyadri Medical Centre,Kolkata,WB,East,Multi-Speciality Hospitals,Private Corporate,Yes,230,Medium (150-399 beds),1
+100063,Pragati Health City,Puri,OD,East,Multi-Speciality Hospitals,Government - State,Yes,136,Small (<150 beds),2
+100064,Kalinga Medical Centre,Varanasi,UP,North,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,632,Large (400+ beds),3
+100065,Kaveri Multi-Speciality Hospital,Jaipur,RJ,North,District & Rural Hospitals,Government - State,Yes,44,Small (<150 beds),2
+100066,Shanti Heart & Care Institute,Thiruvananthapuram,KL,South,Multi-Speciality Hospitals,Government - State,Yes,646,Large (400+ beds),4
+100067,Vaishali General Hospital,Bengaluru,KA,South,District & Rural Hospitals,Charitable Trust / Non-Profit,Yes,86,Small (<150 beds),4
+100068,Jeevan General Hospital,Cuttack,OD,East,Multi-Speciality Hospitals,Government - State,Yes,382,Medium (150-399 beds),1
+100069,Arogya Trust Hospital,Gandhinagar,GJ,West,District & Rural Hospitals,Government - State,Yes,89,Small (<150 beds),3
+100070,Bharat Super Speciality Hospital,Agra,UP,North,Multi-Speciality Hospitals,Government - Central,Yes,307,Medium (150-399 beds),3
+100071,Ganga Memorial Hospital,Durgapur,WB,East,Multi-Speciality Hospitals,Private Corporate,Yes,328,Medium (150-399 beds),3
+100072,Malabar Super Speciality Hospital,Ajmer,RJ,North,Multi-Speciality Hospitals,Private Corporate,Yes,337,Medium (150-399 beds),2
+100073,Sanjeevani Medical Centre,Mangaluru,KA,South,Multi-Speciality Hospitals,Private Corporate,Yes,355,Medium (150-399 beds),4
+100074,Indraprastha Heart & Care Institute,Chennai,TN,South,Multi-Speciality Hospitals,Private Corporate,Yes,469,Large (400+ beds),3
+100075,Swasthya General Hospital,Rajkot,GJ,West,Multi-Speciality Hospitals,Government - State,Yes,202,Medium (150-399 beds),3
+100076,Aravalli Multi-Speciality Hospital,Surat,GJ,West,Multi-Speciality Hospitals,Private Corporate,Yes,394,Medium (150-399 beds),3
+100077,Narmada Medical Centre,Kota,RJ,North,Multi-Speciality Hospitals,Private Corporate,Yes,549,Large (400+ beds),1
+100078,Indraprastha Memorial Hospital,Tiruchirappalli,TN,South,District & Rural Hospitals,Government - State,No,101,Small (<150 beds),2
+100079,Saraswati Trust Hospital,Siliguri,WB,East,District & Rural Hospitals,Charitable Trust / Non-Profit,No,114,Small (<150 beds),5
+100080,Bharat General Hospital,Noida,DL,North,Multi-Speciality Hospitals,Private Corporate,Yes,179,Medium (150-399 beds),2
+100081,Ganga Super Speciality Hospital,Madurai,TN,South,Multi-Speciality Hospitals,Government - Central,Yes,361,Medium (150-399 beds),4
+100082,Pragati General Hospital,Sambalpur,OD,East,Multi-Speciality Hospitals,Private Corporate,Yes,192,Medium (150-399 beds),2
+100083,Navjeevan Super Speciality Hospital,Tiruchirappalli,TN,South,Multi-Speciality Hospitals,Private Corporate,Yes,416,Large (400+ beds),4
+100084,Kalinga Super Speciality Hospital,Chennai,TN,South,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,671,Large (400+ beds),4
+100085,Narmada General Hospital,Thrissur,KL,South,Multi-Speciality Hospitals,Government - State,Yes,563,Large (400+ beds),3
+100086,Jeevan Health City,Mangaluru,KA,South,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,587,Large (400+ beds),4
+100087,Lotus Heart & Care Institute,Tiruchirappalli,TN,South,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,554,Large (400+ beds),4
+100088,Shanti Medical Centre,Jaipur,RJ,North,Multi-Speciality Hospitals,Government - State,Yes,497,Large (400+ beds),2
+100089,Kalinga Trust Hospital,Rourkela,OD,East,Multi-Speciality Hospitals,Government - State,Yes,395,Medium (150-399 beds),1
+100090,Arogya Health City,Vadodara,GJ,West,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,303,Medium (150-399 beds),5
+100091,Narmada Trust Hospital,Rajkot,GJ,West,Multi-Speciality Hospitals,Government - State,Yes,135,Small (<150 beds),3
+100092,Bharat Trust Hospital,Gurugram,DL,North,Multi-Speciality Hospitals,Government - State,Yes,162,Medium (150-399 beds),2
+100093,Ashirwad Trust Hospital,Kota,RJ,North,Multi-Speciality Hospitals,Private Corporate,Yes,167,Medium (150-399 beds),2
+100094,Swasthya Super Speciality Hospital,Rajkot,GJ,West,Multi-Speciality Hospitals,Private Corporate,Yes,312,Medium (150-399 beds),3
+100095,Lotus Multi-Speciality Hospital,Asansol,WB,East,District & Rural Hospitals,Private Corporate,Yes,135,Small (<150 beds),2
+100096,Narmada Memorial Hospital,Puri,OD,East,Multi-Speciality Hospitals,Government - Central,Yes,589,Large (400+ beds),1
+100097,Pragati Heart & Care Institute,Bengaluru,KA,South,Multi-Speciality Hospitals,Private Corporate,Yes,353,Medium (150-399 beds),2
+100098,Sahyadri Trust Hospital,Faridabad,DL,North,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,258,Medium (150-399 beds),3
+100099,Ganga Multi-Speciality Hospital,Nashik,MH,West,District & Rural Hospitals,Charitable Trust / Non-Profit,No,116,Small (<150 beds),4
+100100,Sahyadri Health City,Prayagraj,UP,North,District & Rural Hospitals,Government - Central,No,42,Small (<150 beds),3
+100101,Suryodaya Medical Centre,Madurai,TN,South,Multi-Speciality Hospitals,Private Corporate,Yes,335,Medium (150-399 beds),4
+100102,Deccan Heart & Care Institute,Chennai,TN,South,Multi-Speciality Hospitals,Private Corporate,Yes,444,Large (400+ beds),5
+100103,Nilgiri Memorial Hospital,Siliguri,WB,East,Multi-Speciality Hospitals,Government - Central,Yes,223,Medium (150-399 beds),1
+100104,Navjeevan Health City,Faridabad,DL,North,Multi-Speciality Hospitals,Government - State,Yes,542,Large (400+ beds),1
+100105,Vaishali Memorial Hospital,Agra,UP,North,District & Rural Hospitals,Charitable Trust / Non-Profit,Yes,84,Small (<150 beds),1
+100106,Ashirwad Medical Centre,Rajkot,GJ,West,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,433,Large (400+ beds),5
+100107,Sanjeevani Heart & Care Institute,Varanasi,UP,North,District & Rural Hospitals,Government - Central,No,106,Small (<150 beds),3
+100108,Ashirwad General Hospital,Pune,MH,West,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,234,Medium (150-399 beds),3
+100109,Saraswati General Hospital,Kanpur,UP,North,Multi-Speciality Hospitals,Private Corporate,Yes,337,Medium (150-399 beds),1
+100110,Kaveri Heart & Care Institute,Pune,MH,West,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,579,Large (400+ beds),3
+100111,Sahyadri Super Speciality Hospital,Asansol,WB,East,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,140,Small (<150 beds),5
+100112,Indraprastha Multi-Speciality Hospital,Prayagraj,UP,North,District & Rural Hospitals,Government - State,No,97,Small (<150 beds),1
+100113,Ganga Trust Hospital,Kolkata,WB,East,District & Rural Hospitals,Private Corporate,Yes,93,Small (<150 beds),4
+100114,Kalinga General Hospital,Kochi,KL,South,District & Rural Hospitals,Charitable Trust / Non-Profit,Yes,145,Small (<150 beds),3
+100115,Vaishali Super Speciality Hospital,Thrissur,KL,South,District & Rural Hospitals,Charitable Trust / Non-Profit,Yes,94,Small (<150 beds),5
+100116,Bharat Medical Centre,Coimbatore,TN,South,Multi-Speciality Hospitals,Government - State,Yes,138,Small (<150 beds),3
+100117,Suryodaya Memorial Hospital,Sambalpur,OD,East,Multi-Speciality Hospitals,Government - Central,Yes,269,Medium (150-399 beds),4
+100118,Malabar Medical Centre,Agra,UP,North,Multi-Speciality Hospitals,Government - State,Yes,390,Medium (150-399 beds),1
+100119,Deccan Medical Centre,Agra,UP,North,Multi-Speciality Hospitals,Government - Central,Yes,141,Small (<150 beds),2
+100120,Kaveri General Hospital,Belagavi,KA,South,Multi-Speciality Hospitals,Charitable Trust / Non-Profit,Yes,458,Large (400+ beds),2

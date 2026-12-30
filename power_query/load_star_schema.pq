@@ -47,7 +47,7 @@ let
         {"Emergency_Services", type text},
         {"Bed_Count", Int64.Type},
         {"Size_Tier", type text},
-        {"CMS_Overall_Star_Rating", Int64.Type}
+        {"NABH_Overall_Star_Rating", Int64.Type}
     })
 in
     Typed

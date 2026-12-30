@@ -1,6 +1,6 @@
-# Healthcare | HCAHPS Survey Analysis (Power BI)
+# Healthcare | Indian Hospital System HCAHPS Survey Analysis (Power BI & Excel)
 
-An end-to-end **Healthcare Data Analytics** project built for **Microsoft Power BI**, analyzing patient experience across **120 U.S. hospitals**, **10 official CMS HCAHPS measures**, and **6 reporting quarters (`2025-Q1` – `2026-Q2`)** covering **207,976 completed surveys**.
+An end-to-end **Indian Healthcare Data Analytics** project built for **Microsoft Power BI** and **Microsoft Excel**, analyzing patient experience across **120 Indian hospitals** (spanning **10 states & 4 zones**: South, West, East, North), **10 core HCAHPS-framework measures benchmarked to NABH standards**, and **6 reporting quarters (`2025-Q1` – `2026-Q2`)** covering **207,710 completed surveys**.
 
 > **Note:** Open `HCAHPS_Survey_Analysis.pbip` directly in **Power BI Desktop** (click **Refresh** on first open) — or launch `report_preview/HCAHPS_Dashboard_Preview.html` in any browser for an instant offline interactive preview.
 
@@ -9,7 +9,7 @@ An end-to-end **Healthcare Data Analytics** project built for **Microsoft Power 
 | Path | Description |
 | :--- | :--- |
 | `HCAHPS_Survey_Analysis.pbip` | Native Power BI Project entry file (TMDL Semantic Model + 3-page Report). |
-| `HCAHPS_Hospital_System_Dashboard.xlsx` | Interactive Excel Hospital System Report (5 tabs, linked slicers, 5 PivotCharts, heatmaps, 120-hospital directory). |
+| `HCAHPS_Hospital_System_Dashboard.xlsx` | Interactive Excel Indian Hospital System Report (5 tabs, linked slicers, 5 PivotCharts, heatmaps, 120-hospital directory). |
 | `Hospital_System_Dashboard_Preview.pdf` / `Hospital_System_Scorecard_Preview.pdf` | Ready-to-share landscape PDF exports of the Hospital System Excel dashboard and scorecard. |
 | `HCAHPS_Survey_Analysis.SemanticModel/` | Star-schema TMDL model, relationships, `DataFolderPath` parameter, and `_Measures` DAX table. |
 | `HCAHPS_Survey_Analysis.Report/` | 3-page Power BI report (`Executive Overview`, `Measures & Domains`, `State & Hospital Benchmarks`). |
@@ -18,7 +18,7 @@ An end-to-end **Healthcare Data Analytics** project built for **Microsoft Power 
 | `power_query/load_star_schema.pq` | Parameterized Power Query (M) ETL script. |
 | `theme/hcahps_healthcare_theme.json` | Custom Healthcare Power BI theme (Clinical Navy, Medical Teal, Sky Blue, Amber, Coral). |
 | `report_preview/HCAHPS_Dashboard_Preview.html` | Zero-dependency interactive browser dashboard mirroring all 3 Power BI pages. |
-| `generate_hcahps_data.py` | Reproducible Python generator for the synthetic CMS-aligned dataset. |
+| `generate_hcahps_data.py` | Reproducible Python generator for the synthetic NABH-aligned Indian hospital dataset. |
 
 ## Star Schema Data Model
 
@@ -45,7 +45,7 @@ erDiagram
         string Emergency_Services
         int Bed_Count
         string Size_Tier
-        int CMS_Overall_Star_Rating
+        int NABH_Overall_Star_Rating
     }
     hcahps_measures {
         string Measure_ID PK
@@ -78,22 +78,23 @@ erDiagram
 
 | Metric | Value |
 | :--- | :--- |
-| Active Hospitals | 120 (across 10 states, 4 regions) |
-| Completed Surveys | 207,976 (unique hospital-quarters) |
+| Active Hospitals | 120 Indian hospitals (across 10 states, 4 zones: South, West, East, North) |
+| Completed Surveys | 207,710 (unique hospital-quarters) |
 | Measure Response Rows | 7,200 |
-| Average Top-Box Score | **70.2%** |
-| CMS National Benchmark | **69.4%** (**+0.8 pp** variance) |
-| Average Bottom-Box Score | **8.5%** |
-| Average Response Rate | **24.4%** |
-| Avg CMS Hospital Star Rating | **3.18 / 5.0** |
+| Average Top-Box Score | **68.9%** |
+| NABH National Benchmark | **69.4%** (**-0.5 pp** variance) |
+| Average Bottom-Box Score | **9.2%** |
+| Average Response Rate | **24.5%** |
+| Avg NABH Hospital Star Rating | **2.92 / 5.0** |
 
 ## Key Analytical Findings
 
-- **Upward Patient Experience Trend**: Overall Top-Box performance improved from **68.2% (`2025-Q1`)** to **71.9% (`2026-Q2`)**, a **+3.7 pp** gain over 6 quarters (with a typical winter dip in Q1).
-- **Strongest Measures**: **Discharge Information (87.2%)**, **Doctor Communication (81.0%)**, and **Nurse Communication (80.0%)** consistently lead patient satisfaction.
-- **Top Improvement Priorities**: **Care Transition (51.9%)**, **Hospital Quietness (60.1%, +0.1 pp vs benchmark)**, **Medicine Communication (63.0%)**, and **Staff Responsiveness (65.1%, +0.1 pp vs benchmark)**.
-- **Ownership Gap**: **Voluntary non-profit hospitals (72.7%)** outperform **Proprietary / for-profit hospitals (64.9%)** by **+7.8 pp**, with Government hospitals around **68.6–68.7%**.
-- **Regional Leaders**: **West (72.5%)** leads patient satisfaction, followed by **Northeast (69.7%)** and **South (69.7%)**, while **Midwest (68.7%)** trails.
+- **Upward Patient Experience Trend**: Overall Top-Box performance improved from **67.0% (`2025-Q1`)** to **70.5% (`2026-Q2`)**, a **+3.5 pp** gain over 6 quarters (with a slight seasonal dip in Q1 winter).
+- **Strongest Measures**: **Discharge Information (85.9%)**, **Doctor Communication (79.5%)**, and **Nurse Communication (78.6%)** consistently lead patient satisfaction.
+- **Top Improvement Priorities**: **Care Transition (50.6%)**, **Hospital Quietness (58.9%, -1.1 pp vs benchmark)**, **Medicine Communication (61.7%)**, and **Staff Responsiveness (64.0%, -1.0 pp vs benchmark)**.
+- **Ownership Gap**: **Charitable Trust / Non-Profit hospitals (72.7%)** lead **Private Corporate (69.0%)**, **Government - Central (66.8%)**, and **Government - State (65.9%)** hospitals — a **+6.8 pp** gap from Trust to State Govt.
+- **Zonal Leaders**: **South Zone (72.4%)** leads all India zones (led by Kerala **74.8%**, Tamil Nadu **71.7%**, Karnataka **71.6%**), followed by **West (70.8%)**, **East (66.5%)**, and **North (65.4%)**.
+- **Hospital Bed Size Effect**: **Small (<150 beds, 70.5%)** and **District/Rural** hospitals outperform **Medium (150-399 beds, 68.8%)** and **Large (400+ beds, 67.3%)** campuses, especially on Quietness & Responsiveness.
 
 ## How to Open in Power BI Desktop
 

@@ -62,12 +62,12 @@ table hospitals
 		summarizeBy: none
 		sourceColumn: Size_Tier
 
-	column CMS_Overall_Star_Rating
+	column NABH_Overall_Star_Rating
 		dataType: int64
 		formatString: 0
-		lineageTag: c0ab5c88-99e2-53ba-b312-d9b339869c62
+		lineageTag: 3381f630-fa89-5e26-a7c8-860185009bf3
 		summarizeBy: average
-		sourceColumn: CMS_Overall_Star_Rating
+		sourceColumn: NABH_Overall_Star_Rating
 
 	partition hospitals = m
 		mode: import
@@ -75,6 +75,6 @@ table hospitals
 				let
 				    Source = Csv.Document(File.Contents(DataFolderPath & "\hospitals.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.None]),
 				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"Facility_ID", type text}, {"Hospital_Name", type text}, {"City", type text}, {"State_Code", type text}, {"Region", type text}, {"Hospital_Type", type text}, {"Ownership", type text}, {"Emergency_Services", type text}, {"Bed_Count", Int64.Type}, {"Size_Tier", type text}, {"CMS_Overall_Star_Rating", Int64.Type}})
+				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"Facility_ID", type text}, {"Hospital_Name", type text}, {"City", type text}, {"State_Code", type text}, {"Region", type text}, {"Hospital_Type", type text}, {"Ownership", type text}, {"Emergency_Services", type text}, {"Bed_Count", Int64.Type}, {"Size_Tier", type text}, {"NABH_Overall_Star_Rating", Int64.Type}})
 				in
 				    Typed

@@ -46,7 +46,7 @@ table _Measures
 		displayFolder: Benchmarking
 		lineageTag: 12306850-aa75-5a01-bc67-c744792ce8df
 
-	measure 'Avg Hospital Star Rating' = CALCULATE(AVERAGE(hospitals[CMS_Overall_Star_Rating]), VALUES(hcahps_responses[Facility_ID]))
+	measure 'Avg Hospital Star Rating' = CALCULATE(AVERAGE(hospitals[NABH_Overall_Star_Rating]), VALUES(hcahps_responses[Facility_ID]))
 		formatString: 0.00
 		displayFolder: Benchmarking
 		lineageTag: 94d0d73d-3672-5866-a46f-dbba6fe2ca89
@@ -79,7 +79,7 @@ table _Measures
 		displayFolder: Time Intelligence
 		lineageTag: d5056ae4-a619-582b-89dc-f37d48efe530
 
-	measure 'KPI Variance Label' = FORMAT([Benchmark Variance (pp)], "+0.0;-0.0;0.0") & " pp vs CMS Benchmark"
+	measure 'KPI Variance Label' = FORMAT([Benchmark Variance (pp)], "+0.0;-0.0;0.0") & " pp vs NABH Benchmark"
 		displayFolder: Formatting
 		lineageTag: 7653ef79-8da5-5156-84b3-4b80dcc1eb10
 

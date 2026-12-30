@@ -1,7 +1,7 @@
 model Model
-	culture: en-US
+	culture: en-IN
 	defaultPowerBIDataSourceVersion: powerBI_V3
-	sourceQueryCulture: en-US
+	sourceQueryCulture: en-IN
 	dataAccessOptions
 		legacyRedirects
 		returnErrorValuesAsNull

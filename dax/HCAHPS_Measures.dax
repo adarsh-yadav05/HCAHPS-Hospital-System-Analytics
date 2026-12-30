@@ -1,5 +1,6 @@
 // ============================================================================
-// HCAHPS SURVEY ANALYSIS — DAX MEASURE LIBRARY
+// INDIAN HOSPITAL SYSTEM — HCAHPS SURVEY ANALYSIS (NABH BENCHMARKED)
+// DAX MEASURE LIBRARY
 // Place all measures inside a dedicated "_Measures" table in Power BI Desktop.
 // Star Schema:
 //   hcahps_responses (Fact)
@@ -42,12 +43,12 @@ National Benchmark % =
 DIVIDE( AVERAGE( hcahps_responses[National_Benchmark_Pct] ), 100, 0 )
 
 Benchmark Variance (pp) =
-// Percentage-point difference vs. CMS National Benchmark
+// Percentage-point difference vs. NABH National Benchmark
 AVERAGE( hcahps_responses[Top_Box_Pct] ) - AVERAGE( hcahps_responses[National_Benchmark_Pct] )
 
 Avg Hospital Star Rating =
 CALCULATE(
-    AVERAGE( hospitals[CMS_Overall_Star_Rating] ),
+    AVERAGE( hospitals[NABH_Overall_Star_Rating] ),
     VALUES( hcahps_responses[Facility_ID] )
 )
 
@@ -127,4 +128,4 @@ RETURN
 KPI Variance Label =
 VAR v = [Benchmark Variance (pp)]
 RETURN
-    FORMAT( v, "+0.0;-0.0;0.0" ) & " pp vs CMS Benchmark"
+    FORMAT( v, "+0.0;-0.0;0.0" ) & " pp vs NABH Benchmark"
